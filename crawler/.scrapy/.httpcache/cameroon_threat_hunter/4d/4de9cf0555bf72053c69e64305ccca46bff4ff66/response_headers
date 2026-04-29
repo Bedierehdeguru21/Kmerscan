@@ -1,0 +1,22 @@
+Date: Wed, 29 Apr 2026 05:12:15 GMT
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Set-Cookie: lang=fr; Path=/; Expires=Thu, 29 Apr 2027 05:12:15 GMT
+Cache-Control: max-age=0, no-cache, must-revalidate
+Cache-Control: max-age=0
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=616
+Vary: Accept-Encoding
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0Wu99xMNVkIuDaYrGbOgnF6aF92tyFtsEMolSTLBuABbfa%2FS4%2BwnJyTVKeyN76JY8sRBt1CAID7Nq6451yKP9Op39bRa5tPZ3yepQ5s%2BsYCqo1L95zAl1xb3MzTEpkxW"}]}
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, OPTIONS
+Access-Control-Allow-Headers: DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Content-Range,Range
+Access-Control-Expose-Headers: DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Content-Range,Range
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+Cf-Ray: 9f3bcf860b95392a-LOS
+Alt-Svc: h3=":443"; ma=86400

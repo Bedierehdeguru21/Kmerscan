@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Bloqué — kmerScan</title>
+  <style>
+    :root {
+      --red: #c0392b;
+      --red-light: #e74c3c;
+      --bg: #0d0d0d;
+      --surface: #1a1a1a;
+      --text: #f0f0f0;
+      --muted: #888;
+      --border: #2a2a2a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--red);
+      border-radius: 16px;
+      padding: 48px 40px;
+      max-width: 540px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .shield {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--red), var(--red-light));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 28px;
+      font-size: 40px;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(231,76,60,0.4); }
+      50% { box-shadow: 0 0 0 12px rgba(231,76,60,0); }
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--red-light);
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .url-box {
+      background: #111;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-family: monospace;
+      font-size: 12px;
+      color: var(--red-light);
+      word-break: break-all;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .threat-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(192,57,43,0.15);
+      border: 1px solid rgba(192,57,43,0.3);
+      color: var(--red-light);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 32px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background: #2ecc71;
+      color: #000;
+    }
+    .btn-primary:hover { background: #27ae60; }
+
+    .btn-report {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .btn-report:hover { color: var(--text); border-color: #555; }
+
+    .powered {
+      margin-top: 36px;
+      font-size: 11px;
+      color: #444;
+    }
+
+    .powered span { color: var(--red-light); font-weight: 700; }
+
+    /* Category icons */
+    .cat-icon::before { content: '🦠'; }
+    .cat-icon.fake_recruitment::before { content: '📋'; }
+    .cat-icon.momo_scam::before { content: '💸'; }
+    .cat-icon.fake_promo::before { content: '📱'; }
+    .cat-icon.fake_govt::before { content: '🏛️'; }
+    .cat-icon.phishing::before { content: '🎣'; }
+    .cat-icon.pyramid_scheme::before { content: '🔺'; }
+
+    #report-status {
+      font-size: 13px;
+      color: #2ecc71;
+      margin-top: 12px;
+      min-height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="shield">🛡️</div>
+    <h1>Site Malveillant Bloqué</h1>
+    <p class="subtitle">
+      kmerScan a bloqué l'accès à ce site car il représente une menace sérieuse
+      pour votre sécurité et vos données personnelles.
+    </p>
+
+    <div class="url-box" id="blocked-url">Chargement...</div>
+
+    <div class="threat-badge">
+      <span class="cat-icon" id="cat-icon"></span>
+      <span id="threat-category">Menace Haute</span>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" onclick="history.back()">
+        ← Retour en sécurité
+      </button>
+      <button class="btn btn-report" id="report-btn">
+        🚩 Signaler une erreur
+      </button>
+    </div>
+
+    <div id="report-status"></div>
+    <div class="powered">Protégé par <span>kmerScan</span> — Cybersécurité Camerounaise</div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const url = params.get("url") || "";
+    const category = params.get("category") || "unknown";
+
+    document.getElementById("blocked-url").textContent = url || "URL inconnue";
+
+    const categoryLabels = {
+      malware: "Logiciel Malveillant",
+      phishing: "Phishing",
+      momo_scam: "Arnaque MoMo",
+      fake_recruitment: "Faux Recrutement",
+      fake_promo: "Fausse Promotion",
+      fake_govt: "Usurpation d'Identité",
+      pyramid_scheme: "Pyramide Financière",
+      unknown: "Menace Détectée",
+    };
+
+    const catIcon = document.getElementById("cat-icon");
+    catIcon.classList.add(category);
+    document.getElementById("threat-category").textContent =
+      categoryLabels[category] || "Menace Haute";
+
+    document.getElementById("report-btn").addEventListener("click", () => {
+      chrome.runtime.sendMessage(
+        { type: "REPORT_URL", url, reason: "User reported block as possible error" },
+        (response) => {
+          const status = document.getElementById("report-status");
+          if (response?.success) {
+            status.textContent = "✅ Signalement envoyé — Merci !";
+          } else {
+            status.textContent = "❌ Erreur d'envoi. Réessayez plus tard.";
+          }
+        }
+      );
+    });
+  </script>
+</body>
+</html>

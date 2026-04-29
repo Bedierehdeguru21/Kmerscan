@@ -1,0 +1,20 @@
+Content-Length: 436902
+Accept-Ranges: bytes
+Vary: Accept-Encoding, Sec-Ch-Ua-Full-Version-List, Sec-Ch-Ua-Platform, Sec-Ch-Ua-Platform-Version, Sec-CH-Prefers-Reduced-Motion
+Content-Type: text/html; charset=UTF-8
+Content-Security-Policy: script-src  'nonce-0FdA6SxVBqt0RYao9sXzNg' 'report-sample' 'self' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https: https://analytics.google.com https://ssl.google-analytics.com https://www.google-analytics.com https://www.google.com https://www.googleadservices.com https://www.gstatic.com/; object-src 'none'; img-src * data:; frame-src https://*.doubleclick.net https://*.google.com https://www.googletagmanager.com https://www.youtube.com; connect-src 'self' https://*.analytics.google.com https://*.doubleclick.net https://*.google-analytics.com https://*.google.com https://*.googlesyndication.com/ https://*.gstatic.com https://auditrecording-pa.googleapis.com https://cdn.ampproject.org https://www.googleadservices.com; report-uri https://csp.withgoogle.com/csp/uxe-owners-acl/chrome; base-uri 'self'
+Content-Security-Policy-Report-Only: require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/uxe-owners-acl/chrome
+Cross-Origin-Resource-Policy: cross-origin
+Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to="uxe-owners-acl/chrome"
+Report-To: {"group":"uxe-owners-acl/chrome","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/uxe-owners-acl/chrome"}]}
+Date: Wed, 29 Apr 2026 05:10:33 GMT
+Pragma: no-cache
+Expires: Fri, 01 Jan 1990 00:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Last-Modified: Mon, 20 Apr 2026 20:30:00 GMT
+X-Content-Type-Options: nosniff
+Accept-Ch: Sec-Ch-Ua-Full-Version-List, Sec-Ch-Ua-Platform, Sec-Ch-Ua-Platform-Version, Sec-CH-Prefers-Reduced-Motion
+Critical-Ch: Sec-Ch-Ua-Full-Version-List, Sec-Ch-Ua-Platform, Sec-Ch-Ua-Platform-Version, Sec-CH-Prefers-Reduced-Motion
+Server: sffe
+X-Xss-Protection: 0
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000

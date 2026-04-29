@@ -1,0 +1,11 @@
+X-Powered-By: PHP/7.4.33
+Content-Type: text/html; charset=UTF-8
+Link: <https://trocradio.com/wp-json/>; rel="https://api.w.org/"
+Link: <https://trocradio.com/wp-json/wp/v2/categories/9>; rel="alternate"; title="JSON"; type="application/json"
+Etag: "375151-1777439512;gz"
+X-Litespeed-Cache: hit
+Content-Encoding: gzip
+Vary: Accept-Encoding
+Date: Wed, 29 Apr 2026 05:18:21 GMT
+Server: LiteSpeed
+Alt-Svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46"

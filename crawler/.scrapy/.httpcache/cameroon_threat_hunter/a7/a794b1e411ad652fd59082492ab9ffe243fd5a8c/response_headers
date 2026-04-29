@@ -1,0 +1,8 @@
+Content-Length: 0
+Location: https://www.whatsapp.com/channel/0029Vb7TdUJ3AzNSeeSswe25
+Strict-Transport-Security: max-age=31536000; preload; includeSubDomains
+Content-Type: text/plain
+Server: proxygen-bolt
+Date: Wed, 29 Apr 2026 05:12:14 GMT
+X-Fb-Connection-Quality: MODERATE; q=0.3, rtt=185, rtx=0, c=16, mss=1188, tbw=4914, tp=-1, tpl=-1, uplat=0, ullat=-1
+Alt-Svc: h3=":443"; ma=86400

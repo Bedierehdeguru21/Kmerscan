@@ -1,0 +1,12 @@
+Access-Control-Allow-Origin: *
+Cache-Control: no-cache
+Cache-Hit: L1
+Content-Encoding: gzip
+Content-Type: text/plain;charset=UTF-8
+Date: Wed, 29 Apr 2026 05:15:49 GMT
+Expires: Thu, 01 Jan 1970 00:00:01 GMT
+Vary: Accept-Encoding
+X-Httpx-Dc: ew8
+X-Httpx-Id: 019dd7aa-35bf-7734-8cb6-3cc55f61b628
+Via: 1.1 google
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000

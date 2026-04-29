@@ -1,0 +1,11 @@
+X-Powered-By: PHP/7.4.33
+Content-Type: text/html; charset=UTF-8
+Link: <https://www.autivie.org/wp-json/>; rel="https://api.w.org/"
+Link: <https://www.autivie.org/wp-json/wp/v2/pages/43>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://www.autivie.org/>; rel=shortlink
+Etag: "4304-1777113573;gz"
+X-Litespeed-Cache: hit
+Content-Encoding: gzip
+Vary: Accept-Encoding
+Date: Wed, 29 Apr 2026 05:03:50 GMT
+Server: LiteSpeed

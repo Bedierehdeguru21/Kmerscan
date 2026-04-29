@@ -1,0 +1,18 @@
+Content-Length: 5888
+Content-Type: text/plain
+Date: Wed, 29 Apr 2026 05:03:30 GMT
+Server: Server
+X-Amz-Rid: 373TS5658MGSD87CQF46
+X-Amz-Request-Id: W29M86S3E41QBK3W
+Last-Modified: Tue, 13 Jan 2026 02:34:08 GMT
+Etag: "d8d20ebbf95a08ec03b9d9f31ace3f3b"
+X-Amz-Server-Side-Encryption: AES256
+Accept-Ranges: bytes
+Strict-Transport-Security: max-age=47474747; includeSubDomains; preload
+Vary: Content-Type,Accept-Encoding,User-Agent
+X-Frame-Options: SAMEORIGIN
+X-Cache: Miss from cloudfront
+Via: 1.1 6b1d3e5e61470abdbb3e83b7e22216b8.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CPT51-P1
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: VKvdyycsJ12MAagLclFCp0p-ZWibcXSY2IMImhaSb-qqsceqaJMcLg==

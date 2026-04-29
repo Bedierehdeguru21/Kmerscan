@@ -1,0 +1,13 @@
+X-Powered-By: PHP/7.4.33
+Content-Type: text/html; charset=UTF-8
+Link: <https://trocradio.com/wp-json/>; rel="https://api.w.org/"
+Link: <https://trocradio.com/wp-json/wp/v2/podcast/3277>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://trocradio.com/?p=3277>; rel=shortlink
+X-Litespeed-Cache-Control: public,max-age=604800
+X-Litespeed-Tag: 0a4_HTTP.200,0a4_podcast,0a4_URL.2077ea95ddabaac54ce6fc5c8b645b32,0a4_Po.3277,0a4_
+Etag: "375191-1777439799;gz"
+X-Litespeed-Cache: miss
+Content-Encoding: gzip
+Vary: Accept-Encoding
+Date: Wed, 29 Apr 2026 05:16:39 GMT
+Server: LiteSpeed

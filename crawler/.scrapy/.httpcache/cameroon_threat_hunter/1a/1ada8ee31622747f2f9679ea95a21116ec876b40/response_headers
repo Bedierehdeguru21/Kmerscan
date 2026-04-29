@@ -1,0 +1,17 @@
+Content-Length: 167
+Date: Wed, 29 Apr 2026 05:10:25 GMT
+Content-Type: text/html
+Cache-Control: max-age=3600
+Expires: Wed, 29 Apr 2026 06:10:25 GMT
+Location: https://andaal.shop/
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=U3UG45fB%2BO%2FFwEBwmFvmA9jp4US9G%2F%2FaW5M7Ah1bKWlTf1G6iCp%2F8Wt%2B90gCL91PScQUqctnofQ2WNboSU%2Fs5W%2Bia1qGeUmZqyd0Qek1wf7Jx7lJDvMwpf9yQxiB"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+Vary: Accept-Encoding
+Server-Timing: cfRequestDuration;dur=3.999949
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+X-Download-Options: noopen
+Server: cloudflare
+Cf-Ray: 9f3bccdc088396ab-LOS
+Alt-Svc: h3=":443"; ma=86400

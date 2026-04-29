@@ -1,0 +1,21 @@
+Content-Length: 475673
+Date: Wed, 29 Apr 2026 05:04:09 GMT
+Content-Type: application/pdf
+Server: cloudflare
+Cf-Ray: 9f3bc3acaa7d4920-LOS
+Cf-Cache-Status: HIT
+Accept-Ranges: bytes
+Cache-Control: public, max-age=31536000
+Etag: "69c6961c-74219"
+Last-Modified: Fri, 27 Mar 2026 14:37:16 GMT
+Vary: Accept-Encoding
+Ki-Cf-Cache-Status: HIT
+X-Content-Type-Options: nosniff
+X-Edge-Location-Klb: 1
+Ki-Cache-Tag: 44881025-0161-4c67-831a-10b2e2fe34f8,b8c3288e58db20460c6f4c4d668993d152567ddbeec0d4147e671dbac893b4d8
+Ki-Cache-Type: CDN
+Ki-Edge: v=27.1.0;mv=99.9.9
+Ki-Origin: g1p
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=y%2Bs74DUejNKObQ93nGLX%2Fcvvt4ny4ayeXIaQnMpaISB18ZrecEjyWAiL4T84WT%2BGrSPxTbUlLPTuLfCfSkCa6YofiTbiWaHSVDdsRbSIG65CPtMhLaitYg%3D%3D"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+Alt-Svc: h3=":443"; ma=86400

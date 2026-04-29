@@ -1,0 +1,11 @@
+Server: nginx
+Date: Wed, 29 Apr 2026 05:43:12 GMT
+Content-Type: text/html; charset=UTF-8
+Vary: Accept-Encoding
+Expires: Wed, 11 Jan 1984 05:00:00 GMT
+Cache-Control: no-cache, must-revalidate, max-age=0, no-store, private
+Set-Cookie: wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly
+X-Frame-Options: SAMEORIGIN
+Content-Security-Policy: frame-ancestors 'self';
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Encoding: gzip

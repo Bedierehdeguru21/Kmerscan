@@ -1,0 +1,20 @@
+Date: Wed, 29 Apr 2026 05:03:54 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Encoding: gzip
+Cf-Ray: 9f3bc34bbf604920-LOS
+Cf-Cache-Status: DYNAMIC
+Link: <https://kva.nl/wp-json/>; rel="https://api.w.org/"
+Vary: Accept-Encoding
+Ki-Cf-Cache-Status: BYPASS
+X-Content-Type-Options: nosniff
+X-Edge-Location-Klb: 1
+Ki-Cache-Type: None
+Ki-Edge: v=27.1.0;mv=99.9.9
+Ki-Origin: g1p
+X-Kinsta-Cache: HIT
+X-Robots-Tag: noindex, follow
+Set-Cookie: __cf_bm=jaN6_Uo.VW6krgDETZ4xwg5wIm94AhWo.OTfqTZF2jI-1777439034-1.0.1.1-FbYz_WygloB3C1om.xCy.2Br5qR0EeSwzNv5KpSwM0mGbUU3eVI3WLVnWIT2Aj6Vj45PfRXxcODiZ.Gu2W5nDbISFCD.1mgJOdbEeOaLhsA; path=/; expires=Wed, 29-Apr-26 05:33:54 GMT; domain=.kva.nl; HttpOnly; Secure; SameSite=None
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=gv4r1tjGY70yZeFP0VTCrIaQILpgocAZX2NxtyE%2FxNd5LmG3AhCB5W%2BhaJnGvWO4ifplpdAktrm4Buw1LbXGeToqUzmbN%2FDKuUWx%2F%2FKEhEO4VsjmqZSCrA%3D%3D"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+Server: cloudflare
+Alt-Svc: h3=":443"; ma=86400

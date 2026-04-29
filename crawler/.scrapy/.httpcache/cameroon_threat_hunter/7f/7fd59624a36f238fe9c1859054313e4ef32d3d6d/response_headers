@@ -1,0 +1,17 @@
+Content-Length: 52208
+Date: Wed, 29 Apr 2026 04:46:11 GMT
+Server: Apache
+Strict-Transport-Security: max-age=31536000
+Cache-Control: max-age=3600, public, s-maxage=31536000
+Content-Language: nl
+X-Content-Type-Options: nosniff
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Vary: Cookie
+Content-Security-Policy: default-src 'self'; child-src 'self' *.youtube.com blob: *.youtube-nocookie.com *.vimeo.com; connect-src 'self' https://kansspelautoriteit.containers.piwik.pro https://*.piwik.pro https://kansspelautoriteit.piwik.pro https://kansspelautoriteit.containers.piwik.pro/; font-src 'self' data: *.googleusercontent.com https://stackpath.bootstrapcdn.com; frame-src 'self' *.youtube.com https://openovergokken.nl https://formulieren.kansspelautoriteit.nl https://*.issuu.com/ *.youtube-nocookie.com *.vimeo.com https://*.bbvms.com https://kansspelautoriteit.piwik.pro; img-src 'self' data: https://www.toegankelijkheidsverklaring.nl https://www.openbasiskaart.nl https://helpdesk.kaartviewer.nl https://kansspelautoriteit.piwik.pro; object-src 'none'; script-src 'self' https://kansspelautoriteit.containers.piwik.pro 'sha256-FZyXrzx0B6VkUqxTDuY0Fdw7u2zDl+orj6Bw3LJ32F4=' 'sha256-mE1LA8uKTkL3s0l3C7nLA3MZOomOuQ/akYxHC0KykaA=' 'sha256-mr7OmOXLYe1LRL84nipe1MEy60b1rprpk6LEVZ+p49I=' https://kansspelautoriteit.containers.piwik.pro/; script-src-attr 'self'; script-src-elem 'self' https://kansspelautoriteit.containers.piwik.pro 'sha256-FZyXrzx0B6VkUqxTDuY0Fdw7u2zDl+orj6Bw3LJ32F4=' 'sha256-mE1LA8uKTkL3s0l3C7nLA3MZOomOuQ/akYxHC0KykaA=' 'sha256-mr7OmOXLYe1LRL84nipe1MEy60b1rprpk6LEVZ+p49I=' 'sha256-Ma8pM+ZUx+1xlmTK41zR+D9bQrwkBTqcLG0rOL2Wp/g=' https://kansspelautoriteit.containers.piwik.pro/; style-src 'self' 'unsafe-hashes' 'sha256-3juv2Ft1FaY3xWYNGXExi9oTqA3RQ4gtgCqyf3mxGhU=' https://stackpath.bootstrapcdn.com 'sha256-3lLjvpn0hfmuulQYNSUWKiNpmIiMg70GweVDtUWv7zA=' 'sha256-7xqMqDOfWqvgvujBp1NXgw9yq9uWja1UZbZbBoSphjU=' 'sha256-5uIP+HBVRu0WW8ep6d6+YVfhgkl0AcIabZrBS5JJAzs=' 'sha256-OJc1baYqNqUSqPRicVIUCqTfBPebRFwr5Zz0i9UJ2EI='; base-uri 'self'; frame-ancestors 'self'
+Referrer-Policy: same-origin
+Last-Modified: Wed, 29 Apr 2026 04:46:10 GMT
+Etag: "1777437970"
+Content-Type: text/html; charset=UTF-8
+Age: 1099
+Accept-Ranges: bytes
+X-Frame-Options: SAMEORIGIN

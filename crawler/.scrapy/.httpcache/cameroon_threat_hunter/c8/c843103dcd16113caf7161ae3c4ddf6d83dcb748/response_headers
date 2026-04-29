@@ -1,0 +1,11 @@
+X-Powered-By: PHP/8.2.30
+Content-Type: text/html; charset=UTF-8
+Link: <https://studio.de.com/wp-json/>; rel="https://api.w.org/"
+Link: <https://studio.de.com/wp-json/wp/v2/pages/907>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://studio.de.com/>; rel=shortlink
+Cache-Control: public, max-age=0
+Expires: Wed, 29 Apr 2026 05:03:41 GMT
+Content-Encoding: gzip
+Vary: Accept-Encoding
+Date: Wed, 29 Apr 2026 05:03:41 GMT
+Server: LiteSpeed

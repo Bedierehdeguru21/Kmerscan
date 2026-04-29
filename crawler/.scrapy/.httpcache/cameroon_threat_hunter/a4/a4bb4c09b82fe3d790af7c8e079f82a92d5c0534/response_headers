@@ -1,0 +1,20 @@
+Date: Wed, 29 Apr 2026 05:03:00 GMT
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+X-Drupal-Cache: MISS
+Content-Language: fr
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Link: <https://www.emploi.cm/>; rel="canonical",<https://www.emploi.cm/>; rel="shortlink",<https://www.emploi.cm/>; rel="canonical",<https://www.emploi.cm/>; rel="shortlink"
+Cache-Control: public, max-age=0
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Vary: Cookie,Accept-Encoding
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=1,cfOrigin;dur=155
+Last-Modified: Wed, 29 Apr 2026 05:03:00 GMT
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=QR%2BhZEiWikm9%2B7%2F9eWOw9nkoDnyMhqFhvox4MboTKrj3bnuS2HThl3992FGZSSbp59gNM8%2BlwNgL9dFBEMELESCYj8f7TE77t4uPdWd1hOPqTgKBDSy0X5CBHEvt39J3"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Cf-Cache-Status: DYNAMIC
+Content-Encoding: gzip
+Cf-Ray: 9f3bc1f99e1496ab-LOS
+Alt-Svc: h3=":443"; ma=86400

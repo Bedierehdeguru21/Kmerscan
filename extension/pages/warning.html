@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avertissement — kmerScan</title>
+  <style>
+    :root {
+      --orange: #e67e22;
+      --orange-light: #f39c12;
+      --bg: #0f0f0f;
+      --surface: #1c1c1c;
+      --text: #f0f0f0;
+      --muted: #888;
+      --border: #2e2e2e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--orange);
+      border-radius: 16px;
+      padding: 44px 40px;
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .warning-icon {
+      width: 72px;
+      height: 72px;
+      background: linear-gradient(135deg, var(--orange), var(--orange-light));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      font-size: 36px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--orange-light);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+
+    .url-box {
+      background: #111;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-family: monospace;
+      font-size: 12px;
+      color: var(--orange-light);
+      word-break: break-all;
+      margin-bottom: 16px;
+      text-align: left;
+    }
+
+    .risk-details {
+      background: rgba(230,126,34,0.08);
+      border: 1px solid rgba(230,126,34,0.2);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .risk-details h3 {
+      font-size: 12px;
+      color: var(--orange-light);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+
+    .risk-details ul {
+      list-style: none;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .risk-details li::before {
+      content: "• ";
+      color: var(--orange);
+    }
+
+    .countdown {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .countdown span {
+      color: var(--orange-light);
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-back {
+      background: #2ecc71;
+      color: #000;
+    }
+    .btn-back:hover { background: #27ae60; }
+
+    .btn-proceed {
+      background: transparent;
+      color: var(--orange-light);
+      border: 1px solid var(--orange);
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .btn-proceed.active {
+      opacity: 1;
+      cursor: pointer;
+    }
+    .btn-proceed.active:hover {
+      background: rgba(230,126,34,0.15);
+    }
+
+    .status {
+      margin-top: 14px;
+      font-size: 13px;
+      min-height: 20px;
+    }
+
+    .powered {
+      margin-top: 28px;
+      font-size: 11px;
+      color: #444;
+    }
+    .powered span { color: var(--orange-light); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="warning-icon">⚠️</div>
+    <h1>Site Potentiellement Dangereux</h1>
+    <p class="subtitle">
+      Ce site présente plusieurs signaux d'alerte. kmerScan recommande de ne pas continuer.
+      Si vous êtes sûr de votre démarche, vous pouvez passer dans <span id="cd-display">10</span> secondes.
+    </p>
+
+    <div class="url-box" id="warn-url">Chargement...</div>
+
+    <div class="risk-details" id="risk-details" style="display:none">
+      <h3>Signaux détectés</h3>
+      <ul id="signals-list"></ul>
+    </div>
+
+    <div class="countdown">
+      Accès possible dans <span id="countdown">10</span>s
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-back" onclick="history.back()">
+        ← Retour en sécurité
+      </button>
+      <button class="btn btn-proceed" id="proceed-btn" disabled>
+        ⚠ Continuer quand même
+      </button>
+    </div>
+
+    <div class="status" id="status"></div>
+    <div class="powered">Analysé par <span>kmerScan</span></div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const url = decodeURIComponent(params.get("url") || "");
+    const token = params.get("token") || "";
+    const category = params.get("category") || "";
+
+    document.getElementById("warn-url").textContent = url || "URL inconnue";
+
+    // Build signals list from category
+    const signals = {
+      fake_promo: ["Mot-clés de promotion suspecte détectés", "Possibilité d'usurpation de marque MTN/Orange"],
+      momo_scam: ["Références à Mobile Money détectées", "Demande possible de code PIN ou secrets"],
+      fake_recruitment: ["Termes de recrutement suspects", "Possible usurpation d'institution officielle"],
+      phishing: ["Tentative possible de vol d'identifiants", "Structure URL inhabituelle"],
+      fake_govt: ["Imitation possible de site gouvernemental"],
+      pyramid_scheme: ["Promesses de gains garantis suspects"],
+    };
+
+    const signalList = signals[category] || ["Comportement URL suspect", "TLD inhabituel détecté"];
+    const ul = document.getElementById("signals-list");
+    signalList.forEach((s) => {
+      const li = document.createElement("li");
+      li.textContent = s;
+      ul.appendChild(li);
+    });
+    document.getElementById("risk-details").style.display = "block";
+
+    // Countdown timer
+    let seconds = 10;
+    const cdEl = document.getElementById("countdown");
+    const proceedBtn = document.getElementById("proceed-btn");
+
+    const timer = setInterval(() => {
+      seconds--;
+      cdEl.textContent = seconds;
+      if (seconds <= 0) {
+        clearInterval(timer);
+        cdEl.textContent = "0";
+        proceedBtn.disabled = false;
+        proceedBtn.classList.add("active");
+      }
+    }, 1000);
+
+    // Proceed with bypass token validation
+    proceedBtn.addEventListener("click", async () => {
+      if (!token) {
+        document.getElementById("status").textContent =
+          "❌ Aucun jeton de bypass disponible.";
+        return;
+      }
+
+      document.getElementById("status").textContent = "Validation en cours...";
+      proceedBtn.disabled = true;
+
+      chrome.runtime.sendMessage(
+        { type: "VALIDATE_BYPASS", url, token },
+        (response) => {
+          if (response?.valid) {
+            document.getElementById("status").textContent =
+              "✅ Accès autorisé. Redirection...";
+            setTimeout(() => {
+              window.location.href = url;
+            }, 800);
+          } else {
+            document.getElementById("status").textContent =
+              "❌ Jeton expiré. Veuillez recharger la page.";
+          }
+        }
+      );
+    });
+  </script>
+</body>
+</html>

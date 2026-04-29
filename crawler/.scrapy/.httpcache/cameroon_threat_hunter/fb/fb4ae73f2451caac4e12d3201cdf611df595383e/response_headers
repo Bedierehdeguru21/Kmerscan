@@ -1,0 +1,10 @@
+Content-Length: 162
+Server: nginx
+Date: Wed, 29 Apr 2026 05:18:12 GMT
+Content-Type: text/html
+Location: https://www.tumblr.com/share/link?url=https://trocradio.com/%cc%82/&name=%E2%80%98%20%C2%A0%C2%BB%20%20%C2%A0%C2%BB%20%20%CC%82%20!
+Alt-Svc: h3=":443"; ma=86400
+X-Nc: BYPASS jnb 2
+Server-Timing: a8c-cdn, dc;desc=jnb, cache;desc=BYPASS;dur=246.0
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Tumblr-Country: CM

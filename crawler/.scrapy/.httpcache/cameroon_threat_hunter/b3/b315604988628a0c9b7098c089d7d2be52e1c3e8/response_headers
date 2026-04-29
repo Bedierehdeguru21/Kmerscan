@@ -1,0 +1,16 @@
+Content-Length: 334
+Server: nginx/1.24.0 (Ubuntu)
+Content-Type: text/html; charset=utf-8
+Date: Wed, 29 Apr 2026 02:43:42 GMT
+Location: https://www.ccsa.ca/en
+X-Drupal-Route-Normalizer: 1
+Content-Language: en
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Cache-Control: max-age=3600, public
+Last-Modified: Wed, 29 Apr 2026 02:43:42 GMT
+Etag: "1777430622"
+Vary: Cookie
+X-Generator: Drupal 10 (https://www.drupal.org)
+X-Drupal-Cache: HIT

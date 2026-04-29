@@ -1,0 +1,15 @@
+Date: Wed, 29 Apr 2026 05:12:06 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://whatsapp.com/channel/0029Vb7TdUJ3AzNSeeSswe25
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Xss-Protection: 1; mode=block
+X-Nginx-Upstream-Cache-Status: MISS
+X-Server-Powered-By: Engintron
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IcnP1ta86ZF1HrihN5XrV4RA3NAspPnzWVF6ORcfBBwtL5xDAsXEI8%2BG8Lj2yLFKEzqg5SDSRUAFci%2BJiYqayMuL4kLwuSPr7T8XdwGgemdl6T9Oxqf3dSbk2iimk08dPQ%3D%3D"}]}
+Cf-Ray: 9f3bcf505baf7a78-LOS

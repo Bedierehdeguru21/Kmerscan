@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+<meta name="description" content="Homepage" />
+<link rel="canonical" href="https://kansspelautoriteit.nl/home" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/sites/default/themes/custom/toptasks_sub_theme_ksa/favicon/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="nl" href="https://kansspelautoriteit.nl/" />
+<link rel="alternate" type="application/rss+xml" title="Nieuws" href="https://kansspelautoriteit.nl/feed/rss/nieuws" />
+<style>
+    .l-hero {
+      background-image: url(/sites/default/files/styles/hero_large/public/2025-12/Beeld_4.jpg?h=0a8b6f8b&itok=M4E1_vq_);
+    }
+    @media all and (max-width: 400px) {
+      .l-hero {
+        background-image: url(/sites/default/files/styles/hero_small/public/2025-12/Beeld_4.jpg?h=0a8b6f8b&itok=l3OWGb5S);
+      }
+    }
+    @media all and (min-width: 401px) and (max-width: 600px) {
+      .l-hero {
+        background-image: url(/sites/default/files/styles/hero_small/public/2025-12/Beeld_4.jpg?h=0a8b6f8b&itok=l3OWGb5S);
+      }
+    }
+    @media all and (min-width: 601px) and (max-width: 1200px) {
+      .l-hero {
+        background-image: url(/sites/default/files/styles/hero_medium/public/2025-12/Beeld_4.jpg?h=0a8b6f8b&itok=g1ol0_7R);
+      }
+    }
+    @media all and (min-width: 1201px) {
+      .l-hero {
+        background-image: url(/sites/default/files/styles/hero_large/public/2025-12/Beeld_4.jpg?h=0a8b6f8b&itok=M4E1_vq_);
+      }
+    }</style>
+
+    <title>Home | Kansspelautoriteit</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_VT8ZSMEA6EUEFbOviUKyh5NLsvKXsv2D0m6gH8AC0Pk.css?delta=0&amp;language=nl&amp;theme=toptasks_sub_theme_ksa&amp;include=eJxtkEtuwzAMRC8kRemJBMoaf2paEkjJtXP6uomNdJENgXnzFgMG1Arx2EpWRN9PfER1AxKE2ASmx-4CKUyXOUvIm4voqXE9gMBFaYX4Rt-0GWyVpzRf7IymkNAgVEa9mje5tVRa4ElHRCPQkpNOK3ylwDjXuDe3T25014rlNavmUkln9X_J1xELnIKkG_ssi80F6aNzMTuCIsRq3Rn266O7Ukep223fmE_xfv-nagsv089KbuAcjtetE37UPe9tybExfgEcnI6V" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_L317rgqjbzeZ8jKdAP69tfY7B7Nxnmbo4nhmYylgy0k.css?delta=1&amp;language=nl&amp;theme=toptasks_sub_theme_ksa&amp;include=eJxtkEtuwzAMRC8kRemJBMoaf2paEkjJtXP6uomNdJENgXnzFgMG1Arx2EpWRN9PfER1AxKE2ASmx-4CKUyXOUvIm4voqXE9gMBFaYX4Rt-0GWyVpzRf7IymkNAgVEa9mje5tVRa4ElHRCPQkpNOK3ylwDjXuDe3T25014rlNavmUkln9X_J1xELnIKkG_ssi80F6aNzMTuCIsRq3Rn266O7Ukep223fmE_xfv-nagsv089KbuAcjtetE37UPe9tybExfgEcnI6V" />
+
+    
+                 <link rel="preload" href="/themes/custom/toptasks_sub_base_theme_ro/fonts/rijkssans/variable/RijksSansWeb-Italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/themes/custom/toptasks_sub_base_theme_ro/fonts/rijkssans/variable/RijksSansWeb-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/themes/custom/toptasks_sub_base_theme_ro/fonts/roserifweb/static/ROserifwebbold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/themes/custom/toptasks_sub_base_theme_ro/fonts/roserifweb/static/ROserifwebitalic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/themes/custom/toptasks_sub_base_theme_ro/fonts/roserifweb/static/ROserifwebregular.woff" as="font" type="font/woff" crossorigin>
+        <link rel="icon" type="image/png" href="/sites/default/themes/custom/toptasks_sub_theme_ksa/favicon/favicon-96x96.png?v=XBJGWebfax" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/sites/default/themes/custom/toptasks_sub_theme_ksa/favicon/favicon.svg?v=XBJGWebfax" />
+  <link rel="shortcut icon" href="/sites/default/themes/custom/toptasks_sub_theme_ksa/favicon/favicon.ico?v=XBJGWebfax" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/sites/default/themes/custom/toptasks_sub_theme_ksa/favicon/apple-touch-icon.png?v=XBJGWebfax" />
+  <meta name="apple-mobile-web-app-title" content="Kansspelautoriteit" />
+  <link rel="manifest" href="/sites/default/themes/custom/toptasks_sub_theme_ksa/favicon/site.webmanifest?v=XBJGWebfax" />
+             </head>
+  <body class="toptasks-menu--above entity-responsive-background-image--node--active user--not-logged-in path--frontpage page--node page--node-type--page">
+    <a href="#pagetitle" class="skip-link">Overslaan en naar de inhoud gaan</a>
+    <div id="start" class="back-to-top-start"></div>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div id="layout-container" class="layout-container"><div id="l-top" class="l-top l-root">        
+
+<nav id="dvg-additional-menu-top" class="additional-menu dvg-additional-menu-top" aria-labelledby="dvg-additional-menu-top__header"><h2 id="dvg-additional-menu-top__header" class="visually-hidden h2">Additioneel menu</h2><ul class="additional-menu__ul"><li class="additional-menu__li"><a href="https://kansspelautoriteit.nl/over-ons" class="additional-menu__link">Over ons</a></li><li class="additional-menu__li"><a href="https://kansspelautoriteit.nl/contact" class="additional-menu__link">Contact</a></li><li class="additional-menu__li"><a href="https://koaportaal.nl/" class="additional-menu__link" target="_blank" rel="noopener noreferrer">Inlog Koa</a></li><li class="additional-menu__li"><a href="https://kansspelautoriteit.nl/netherlands-gambling-authority" class="additional-menu__link">English</a></li></ul></nav>
+
+
+  </div><header id="l-header" class="l-header l-root l-root--alt l-header--with-bottom" role="banner" aria-label="Kop"><div id="l-header__inner" class="l-header__inner"><div id="l-header__top" class="l-header__top"><div id="l-header__header" class="l-header__header">        
+
+<div id="block-toptasks-sub-theme-ksa-branding" class="logo logo--ksa">
+      
+        
+        <a href="/" class="logo__link logo__link--ksa">
+      <svg xmlns="http://www.w3.org/2000/svg" width="294" height="125" viewBox="0 0 294 125" aria-labelledby="site-logo-title site-logo-desc" class="logo__svg" role="img">
+        <title id="site-logo-title">Kansspelautoriteit</title>
+        <desc id="site-logo-desc">Logo dat naar de hoofdpagina leidt</desc>
+        <path fill="#0b4374" d="M120.28-.24h49.83v100h-49.83z"/>
+        <path fill="#fff" d="M146.05 77h-.86v-2.37h.86ZM150 66.42h-.86V64h.86Zm-16-4.15c-.06 0-.51 0-.51.09s.2 0 .51.1c.69.12 1 .47 1.45.47a.69.69 0 0 0 .72-.94c0-.1-.1-.08-.11 0a.76.76 0 0 1-.79.45 12.59 12.59 0 0 0-1.35-.17Zm-4.77 2.4c.08.11.89 1.16-.37 1.57-.05 0-.08.07 0 .11a1.07 1.07 0 0 0 1.38-.33 1.41 1.41 0 0 1-.25 1.67 2 2 0 0 0 1.22.67 1.61 1.61 0 0 0 .76-.8 1.49 1.49 0 0 1 0 .91c1.9.17 2.57-1.35 4-1.08 0 0 .07 0 .07-.06a3 3 0 0 0-2.38-3c-1.8-.35-1.32-1.09-1.32-1.09a2 2 0 0 1 1.21.3.46.46 0 0 0-.06-.47 1.21 1.21 0 0 0 .11-.4c-.85 0-1.08-.19-1.08-.19-.14-.51.22-1.23 1.49-.46a1 1 0 0 0 .29-.72.31.31 0 0 0 .15-.26c0-.21-1-.78-1.27-.85-.07-.31-.46-.76-1.65-.6-.57.07-1-.08-.78-.4 0-.06-.07-.07-.12 0s-.31.5.19.75a1.08 1.08 0 0 1 .58.91c0 .12-.14.12-.16 0a1.53 1.53 0 0 0-2.28-.64 1 1 0 0 0 .87.83.43.43 0 0 0 .4-.39c0-.11.06-.1.1 0a.68.68 0 0 1-1.1.6 2 2 0 0 0-.36 2c.13.61-.16 1.19-.7.92h-.06a.68.68 0 0 0 1.04.5Zm4.06-3.73a.58.58 0 0 1-1-.34c.59-.04.89.02.92.34Zm22 1.48c-.36 0-.72-.17-.78-.45 0-.07-.08-.1-.11 0a.69.69 0 0 0 .72.94c.48 0 .75-.36 1.44-.48.31 0 .52 0 .52-.09s-.45-.1-.52-.1c-.82.03-.92.18-1.38.18Zm7.13 1.76c0-.07 0-.06-.06 0-.54.27-.83-.31-.7-.92a2 2 0 0 0-.36-2 .68.68 0 0 1-1.1-.6c0-.08.09-.1.09 0a.42.42 0 0 0 .41.39 1 1 0 0 0 .87-.83 1.53 1.53 0 0 0-2.28.64c0 .12-.17.11-.16 0a1.08 1.08 0 0 1 .58-.91c.5-.25.31-.63.19-.75s-.15 0-.12 0c.19.32-.22.47-.78.4-1.19-.16-1.59.29-1.65.6-.26.07-1.27.64-1.27.85a.33.33 0 0 0 .14.26 1 1 0 0 0 .3.72c1.27-.77 1.62-.05 1.49.46 0 0-.23.19-1.08.19a1.21 1.21 0 0 0 .11.4.46.46 0 0 0-.06.47 2 2 0 0 1 1.21-.3s.48.75-1.32 1.09a3.06 3.06 0 0 0-2.38 3s0 .06.07.06c1.46-.27 2.12 1.25 4 1.08a1.49 1.49 0 0 1 0-.91 1.65 1.65 0 0 0 .76.8 2 2 0 0 0 1.22-.67 1.39 1.39 0 0 1-.25-1.67 1.07 1.07 0 0 0 1.38.33c.08 0 .07-.09 0-.11-1.25-.41-.43-1.46-.36-1.57a.68.68 0 0 0 1-.5Zm-4.1-3.58a.58.58 0 0 1-1 .34c-.12-.32.17-.38.89-.34Zm-13.47-10.68a.74.74 0 0 0 .12.38c.11.16.1.24 0 .3s-.13.06-.3 0a.63.63 0 0 0-.37-.13.37.37 0 0 0-.41.34.38.38 0 0 0 .41.34.7.7 0 0 0 .37-.12c.17-.11.25-.09.3 0a3.65 3.65 0 0 1-.08 1 .82.82 0 0 0-.68.67c0 .54.59.85.92 1 .34-.18.92-.5.92-1a.79.79 0 0 0-.67-.67 3.3 3.3 0 0 1-.08-1c0-.05.13-.07.29 0a.78.78 0 0 0 .38.12.36.36 0 0 0 .41-.34.38.38 0 0 0-.41-.34.69.69 0 0 0-.38.13c-.16.1-.24.09-.29 0s-.07-.14 0-.3a.74.74 0 0 0 .12-.38.37.37 0 0 0-.34-.41.38.38 0 0 0-.23.41Zm.34 4.06a.65.65 0 0 0-.66.66.66.66 0 1 0 .66-.66Zm0 6.4a13.86 13.86 0 0 1 4.15.52c0-1.35 0-2.11.77-2-.42-1.12 1.39-1.57 1.39-3 0-1-.69-1.08-.89-1.08-.59 0-.51.39-1 .39h-.14s.15.46.38.46.32-.31.55-.31.25.08.25.4a3.09 3.09 0 0 1-.89 1.86.54.54 0 0 0-.45-.24.62.62 0 0 0-.54.66 1.1 1.1 0 0 0 .07.36 1 1 0 0 1-.41.13.5.5 0 0 1-.54-.57c0-1.07 1.43-2 1.43-3.36a1.24 1.24 0 0 0-1.32-1.3c-1 0-.79.88-1.63.88h-.06s.15.54.58.54.59-.8 1-.8c.15 0 .38.1.38.64a4.86 4.86 0 0 1-.52 1.76.61.61 0 0 0-.42-.19.69.69 0 0 0-.6.76.92.92 0 0 0 .28.68c-.22.27-.42.49-.72.49-.58 0-.82-.33-.82-.69s.7-.53.7-1.13a.58.58 0 0 0-.53-.64.71.71 0 0 0-.44.18.8.8 0 0 0-.45-.18.58.58 0 0 0-.53.64c0 .61.71.75.71 1.13s-.26.69-.83.69a1 1 0 0 1-.71-.49 1 1 0 0 0 .28-.68.69.69 0 0 0-.61-.76.65.65 0 0 0-.42.19 5 5 0 0 1-.51-1.76c0-.54.23-.64.38-.64.4 0 .54.8 1 .8s.58-.49.58-.54 0 0-.07 0c-.84 0-.65-.88-1.62-.88a1.24 1.24 0 0 0-1.33 1.29c0 1.35 1.44 2.29 1.44 3.36a.51.51 0 0 1-.54.57 1 1 0 0 1-.42-.13.83.83 0 0 0 .06-.36.62.62 0 0 0-.54-.66.55.55 0 0 0-.44.24 3 3 0 0 1-.9-1.86c0-.32.15-.4.25-.4s.24.31.55.31.38-.29.38-.46-.07 0-.13 0c-.52 0-.42-.39-1-.39-.2 0-.89.1-.89 1.08 0 1.48 1.81 1.91 1.39 3 .77-.1.76.64.77 2a14.26 14.26 0 0 1 4.14-.51Zm-4.87 2c-.72.17-1.24.32-1.47.38 0-.32.13-.62.41-.67a.05.05 0 0 0 0-.09c-.65-.43-1 .4-1 .43-.23 0-.58 0-.58.36 0 .92-2.11 1.44-2.6 1.52a2.48 2.48 0 0 1 1.22 1.43 5.3 5.3 0 0 1 1.51-1.18c.16 0 .23.2.24.33s.05.06.07 0c.33-.49.18-.6.15-.75a.41.41 0 0 1 .49-.49v6.19l-.25.06c-.1 0-1-.75-2-1.47s-1.58-.29-2.76.35a3.61 3.61 0 0 1-3.09.08c-1.33.95-1.79 3.71-1.79 3.71a3.16 3.16 0 0 1-1.12.23c-1 0-1.2-.61-1.2-1 0-1.57 2-2.24 2-3.78a1.87 1.87 0 0 0-2.06-1.9h-1.69a1 1 0 0 1-1-.71c0-.08-.11 0-.08 0s-.08.32-.08.72a.93.93 0 0 0 1 1 1.58 1.58 0 0 0 .7-.15c.07 0 .1 0 .07.06a1.25 1.25 0 0 0-.2 1.16s.07 0 .07 0a1.69 1.69 0 0 1 1.64-1.2 1 1 0 0 1 1 1.09c0 1.26-2.2 2.18-2.2 3.91s1.85 2.13 2.92 1.86c-.07 1.75-2.07 2.36-2.12 1.1 0-.06-.06-.07-.09 0-.25.62-.14 1.16.63 1.34.05 0 0 0 0 .08-.77.49-.35 2.43-.31 3 0 .83-.76.72-.83.7s-.06 0 0 .07a.87.87 0 0 0 1.29.06c.54.16.2.62-.15.86-.06 0-.06.09 0 .09s.92.08 1.07-.6a.87.87 0 0 0 1 .22c.16-.09.94-.37 1 .51 0 .07 0 0 .07 0a.72.72 0 0 0-.39-1.26.6.6 0 0 1 .93.1s.05 0 .05 0c.06-.95-.71-1-1.21-.63 0-.09-.19-.62.55-.61v-.06a.71.71 0 0 0-1.17.08c-.26.31-.91.19-1 .17.2-3.28 3.08-2.11 3.47-3.71 0-.09.06-.06.07 0 .11.39 1.08.45 1.27-.33 0 0 0-.08 0 0-.83.84-2.71-1.78-.14-3.91a3.71 3.71 0 0 1 4.89-.2.31.31 0 0 1-.22.38s0 0 0 .06a.53.53 0 0 0 .63-.13c.48.32.07.75-.12.85s0 .07 0 .07a.73.73 0 0 0 .79-.62h.07v1.87c0 2.66 3.06 3 6.41 5.28 3.35-2.25 6.41-2.62 6.41-5.28v-1.97h.07a.76.76 0 0 0 .8.62s.05 0 0-.07-.6-.53-.12-.85a.53.53 0 0 0 .63.13c.06 0 0 0 0-.06a.31.31 0 0 1-.22-.38 3.72 3.72 0 0 1 4.9.2c2.57 2.13.69 4.74-.15 3.91.18.78 1.16.72 1.27.33 0 0 0-.07.07 0 .39 1.6 3.27.43 3.47 3.71 0 0-.7.14-1-.17a.7.7 0 0 0-1.17-.08s0 .06 0 .06c.75 0 .58.52.56.61-.5-.4-1.26-.32-1.22.63 0 .07 0 .07.05 0a.61.61 0 0 1 .94-.1.72.72 0 0 0-.4 1.26s.07.07.07 0c.08-.88.85-.6 1-.51a.91.91 0 0 0 1-.22c.15.66 1 .6 1.07.6s.07 0 0-.09c-.37-.24-.69-.7-.15-.86a.86.86 0 0 0 1.28-.06c.06-.07 0-.08 0-.07a.64.64 0 0 1-.83-.7c0-.57.46-2.51-.31-3-.05 0-.08-.07 0-.08.79-.18.88-.72.63-1.34 0-.09-.08-.07-.08 0-.06 1.26-2.07.66-2.13-1.1 1.07.28 2.92-.1 2.92-1.86s-2.2-2.66-2.2-3.91a1 1 0 0 1 1-1.09 1.73 1.73 0 0 1 1.76 1.36s0 0 .06 0a1.22 1.22 0 0 0-.2-1.16s0-.1.07-.06a1.58 1.58 0 0 0 .7.15.94.94 0 0 0 1.06-1c0-.4-.14-.59-.08-.72s0-.11-.09 0a1 1 0 0 1-1 .71h-1.69a1.87 1.87 0 0 0-2.06 1.9c0 1.54 2 2.22 2 3.78 0 .37-.19 1-1.21 1a3.16 3.16 0 0 1-1.12-.23s-.45-2.76-1.79-3.71a3.61 3.61 0 0 1-3.09-.08c-1.18-.64-1.73-1.07-2.76-.35s-1.93 1.48-2 1.47l-.25-.06v-6.24a.41.41 0 0 1 .49.49c0 .15-.19.26.15.75h.07s.08-.33.24-.33a5.3 5.3 0 0 1 1.5 1.16 2.57 2.57 0 0 1 1.22-1.43c-.48-.08-2.59-.58-2.59-1.52 0-.31-.36-.38-.59-.36 0 0-.35-.86-1-.43v.09c.28.06.4.36.42.67a23.33 23.33 0 0 0-6.35-.92 22.64 22.64 0 0 0-4 .38v2.15h-.86v-2m-5.73 22a.54.54 0 0 1-.38-.54v-1.36a9.38 9.38 0 0 0-3.49-.53c-1.72 0-2.26.39-2.29.53L128 85s.71-.63 3.19-.47c3 .19 6.13 2 6.13.07v-1.13c-2.4-.01-2.73.74-2.73.86Zm18.5-.87v1.11c0 1.9 3.11.12 6.12-.07 2.5-.16 3.19.48 3.19.48l-.46-2.54c0-.13-.56-.53-2.28-.53a9.62 9.62 0 0 0-3.49.53v1.33a.53.53 0 0 1-.38.54c.07-.13-.27-.88-2.63-.88Zm-7.9-1.15c4.84 0 9.76.25 10.4 1h.06v-2.66c0-.75-5.07-1.2-10.48-1.2s-10.48.44-10.48 1.2v2.58s0 .11.07 0c.73-.7 5.66-.95 10.5-.95Zm-4.32-12.15-.48-.12-.57-.24h.51c.06 0 .06 0 0 0l-.43-.42.56.2c.05 0 .06 0 0 0l-.29-.61.56.37s.05 0 0 0l-.26-.65.5.48s.06 0 0 0c0-.23-.13-.65-.13-.65l.36.54h.06v-.6l.23.54h.07c.07 0 .19-.46.19-.46v.61h-.08l-.11.75c.73-.18 1.64-1.43 2.34-1.43s1.14 1 2.68.49a4.49 4.49 0 0 1 .68 1.76c.59.56 1.43.38 1.43-.21 0-.8-.86-1-.86-1.79a.9.9 0 0 1 1-.91c.38 0 .92.16 1.24.16a.48.48 0 0 0 .5-.38c0-.08.14 0 .13 0s0 .19 0 .37c0 .53-.77.6-.87.53s-.07 0 0 0 .09.41-.05.61a1.16 1.16 0 0 0-.91-.84.41.41 0 0 0-.43.42c0 .48.94.91.94 1.89s-1 1.26-2 1c.05 1 1.48 1.55 1.52.86 0-.06 0 0 0 0a.37.37 0 0 1-.16.64c.25.11.29.62.36.92.11.45.6.2.61.19a.5.5 0 0 1-.66.29c-.26.18.05.34.28.41-.18.07-.53.18-.7-.12a.5.5 0 0 1-.5.31c-.19 0-.32.19-.27.45a.4.4 0 0 1 0-.73.31.31 0 0 0-.45.22s0 0-.05 0c-.18-.52.23-.67.53-.53a.47.47 0 0 0-.58-.25c.06-.17.25-.4.62-.15.19.11.5-.06.53-.07-.65-1.29-1.9-.2-2.18-1.22-.07.22-.61.23-.72-.19s.25.15.47-.18a1.23 1.23 0 0 0 .17-.7 2.23 2.23 0 0 0-2-2.11 3.89 3.89 0 0 0-2.21.75l.57.14a.88.88 0 0 1-1.12.77l.09-.67a.83.83 0 0 0-.43.29.51.51 0 0 1 .3-.61.56.56 0 0 0-.48.25.44.44 0 0 1 .02-.4Zm1.69 4.48c-.21.27-.4 0-.7 0a.31.31 0 0 0-.32.32c-.31-.42 0-.66.23-.68a.37.37 0 0 0-.53 0c0-.51.4-.55.67-.32.06-.19-.08-.33-.3-.34a.41.41 0 0 1 .27-.15c.28 0 .33.37.51.37s.68-.38.72-.42a3.46 3.46 0 0 1-.23-1.19s-.49.07-.49-.35c.15.21.39 0 .53-.17s.83-1.19 1.79-1.19a1.25 1.25 0 0 1 .69.27c-.32.39 0 .79.25.73-1.26.47-1.81.66-1.81 1.71 0 .56.18.85.51.79a.48.48 0 0 1-.36.19c-.26 0-.31-.15-.45-.15s-.61.28-.61.51a.43.43 0 0 0 .22.31.42.42 0 0 1-.52-.27Zm3.3-10.24c-.39 0-.65.06-.63.19.26.17.51.14.7-.22Zm-1.44 1a1.68 1.68 0 0 1 .61 0s0 .08 0 .08c-.58.07-.61.34-1 .34a.46.46 0 0 1-.41-.61s.06 0 .06 0 .39.24.81.12Zm-7.49 12.85c.37.49.74 0 1.25 0 .25 0 .54.08.6.57h.05a.72.72 0 0 0-.43-1.23.66.66 0 0 1 .95.09s.05 0 .05 0c0-1-.7-1-1.22-.61a.49.49 0 0 1 .54-.61s.06 0 0-.05c-.63-.68-1.1.17-1.21.31-.26.34-1.17-.3-1.52-.68a3 3 0 0 0 .8-1.61v-.14a.7.7 0 0 0 .3.08c.18 0 .52-.06.52-.71 0-.05 0 0 0 0a.33.33 0 0 1-.28.16c-.65 0-2-2.16-3.59-2.16a2.58 2.58 0 0 0-1.59.74.49.49 0 0 1 .2.51.58.58 0 0 1-.47.48 15.27 15.27 0 0 1 2.59 1.16c.4.33.32 1 .1 1.87s-.69.73-.87.7a.85.85 0 0 0 .68.35c.42 0 .56-.25.78-.25.37 0 1.12.51 1.12.92a.76.76 0 0 1-.39.57s.97.11 1.11-.53Zm17.55.56a.73.73 0 0 1-.39-.57c0-.4.76-.92 1.12-.92s.37.25.79.25a.82.82 0 0 0 .67-.35c-.18 0-.65.15-.87-.7s-.29-1.54.1-1.87a15.27 15.27 0 0 1 2.59-1.16.62.62 0 0 1-.47-.48.52.52 0 0 1 .2-.51 2.61 2.61 0 0 0-1.59-.74c-1.58 0-2.94 2.16-3.59 2.16a.35.35 0 0 1-.28-.16c0 .65.34.71.53.71a.61.61 0 0 0 .3-.08v.14a3 3 0 0 0 .8 1.61c-.37.38-1.27 1-1.51.68-.11-.14-.59-1-1.22-.31v.05a.5.5 0 0 1 .54.61c-.51-.4-1.22-.34-1.22.61h.06a.63.63 0 0 1 .94-.09.72.72 0 0 0-.43 1.23s0 0 .05 0c.06-.49.36-.57.6-.57.5 0 .87.46 1.26 0 .21.47.91.41 1.09.39ZM141.62 66.3c-.06.06-.22 0-.29 0s.2.37.45.37a.45.45 0 0 0 .31-.14l1.39.44a1.49 1.49 0 0 0-.31.84c-.38-.23-1.87-1-1.87-1l-.46.63c-.08.11-.44-.16-.36-.27l.35-.48c-.12-.13-.39 0-.47 0a.52.52 0 0 1 .67-.26c0-.27-.4-.17-.5-.15a.62.62 0 0 1 .79-.16l.17-.22-.33-.34.2-.27.23.3 1.72-2.38a1.91 1.91 0 0 1 .52-.19 1.9 1.9 0 0 1 0 .55l-1.69 2.38.35.13-.21.28-.42-.2Zm6-.38c0 .21.14.53.42.44 0 .24-.47.46-.68.17a.65.65 0 0 0 .25.93.51.51 0 0 1-.75-.19.64.64 0 0 0-.08.9 2 2 0 0 1-1.64.15 2.87 2.87 0 0 0-1.59-.52c.09-.94.55-1.18 1.42-1.32.69-.1.77-.42.68-.66a1.28 1.28 0 0 0-.67.15c-.08-.12 0-.26 0-.26a.66.66 0 0 1-.06-.22c.47 0 .56-.11.56-.11.08-.5-.42-.55-.81-.28a.48.48 0 0 1-.15-.37s-.08-.11-.08-.15.57-.43.72-.47.24-.39.84-.34a1.92 1.92 0 0 0-.12-.91s0-.07.06 0c.22.14.42.62.57.64 0 0 .68-.35.72-.34a7.21 7.21 0 0 1 .12.77c.09.11.61 0 .84.1v.08a1.9 1.9 0 0 0-.81.42 2.2 2.2 0 0 1 .28 1.39Z"/>
+        <path d="M181.5 64.18a1.08 1.08 0 0 0 .9-1.21v-7.68l-1-.24v-.34a6.1 6.1 0 0 1 1.77-.25 6 6 0 0 1 1.46.17v.3c-.65.19-.91.46-.91 1.15v7.71l1 .24v.34a5.7 5.7 0 0 1-1.86.27 4.79 4.79 0 0 1-1.38-.16v-.3Zm2.3-4.75 3.69-4.19-.84-.19v-.32a5.06 5.06 0 0 1 1.69-.25 3.38 3.38 0 0 1 1.07.14v.3a3.36 3.36 0 0 0-1.14.83l-3.11 3.48 2.77 3.53a4 4 0 0 0 1.74 1.33v.31a1.81 1.81 0 0 1-1.11.34c-.75 0-1.21-.24-1.95-1.29l-2.81-3.92ZM194.24 60.43V60c0-1.68-.41-2-1.38-2a3.3 3.3 0 0 0-2.34 1 2.42 2.42 0 0 1 0-.47c0-1 .73-1.58 2.55-1.58 1.57 0 2.5.8 2.5 2.09 0 .34 0 1.13-.06 1.58v2.52a1.86 1.86 0 0 0 .62.8 3.29 3.29 0 0 1-1.06.8 2.17 2.17 0 0 1-.71-.76 3.23 3.23 0 0 1-2.1.75 1.79 1.79 0 0 1-2-1.74c-.08-1.39 1.42-2.56 3.98-2.56Zm-1.5 3.34a3.22 3.22 0 0 0 1.48-.42v-2.18c-1.76 0-2.7.73-2.7 1.57 0 .63.42 1.03 1.22 1.03ZM197.16 64.21c.4-.15.82-.47.82-.84V58.1l-1-.42v-.34a7.41 7.41 0 0 1 1.86-.28h.38v.84a3.35 3.35 0 0 1 2.3-.87c1.3 0 2.18.83 2.18 2.43v4.37l.81.23v.3a4.38 4.38 0 0 1-1.64.27 3.16 3.16 0 0 1-1-.14v-.27c.39-.18.55-.46.55-1v-3c0-1.53-.63-2.1-1.55-2.1a2.8 2.8 0 0 0-1.61.49v5.25l.87.23v.3a5 5 0 0 1-1.8.27 4.17 4.17 0 0 1-1.17-.14v-.29ZM205.6 62.8a3.1 3.1 0 0 0 2.19 1c.86 0 1.32-.43 1.32-1s-.31-.89-1.34-1.33l-.78-.32a2.06 2.06 0 0 1-1.41-1.94 2.48 2.48 0 0 1 2.71-2.3c1.24 0 1.74.38 1.74 1a2.82 2.82 0 0 1-.08.65 3.41 3.41 0 0 0-1.77-.6c-1 0-1.46.44-1.46 1s.28.87 1.21 1.24l.84.32c1.13.44 1.55 1 1.55 2 0 1.2-1.15 2.29-2.9 2.29-1.36 0-2-.44-2-1.28a1.3 1.3 0 0 1 .18-.73ZM211.36 62.8a3.1 3.1 0 0 0 2.19 1c.86 0 1.32-.43 1.32-1s-.31-.89-1.34-1.33l-.78-.32a2.06 2.06 0 0 1-1.41-1.94 2.48 2.48 0 0 1 2.71-2.3c1.24 0 1.74.38 1.74 1a2.82 2.82 0 0 1-.08.65 3.41 3.41 0 0 0-1.77-.6c-1 0-1.46.44-1.46 1s.28.87 1.22 1.24l.83.32c1.13.44 1.55 1 1.55 2 0 1.2-1.15 2.29-2.9 2.29-1.36 0-2-.44-2-1.28a1.43 1.43 0 0 1 .18-.73ZM219.15 67.52l1 .21v.32a6.35 6.35 0 0 1-2 .24 4.05 4.05 0 0 1-1.16-.14v-.27c.41-.13.82-.44.82-.84V58.1l-1-.42v-.34a7.48 7.48 0 0 1 1.87-.28h.38v.71a3.1 3.1 0 0 1 2-.8c1.57 0 2.82 1.16 2.82 3.29 0 2.9-1.8 4.39-3.8 4.39a2.83 2.83 0 0 1-1-.19v3.06Zm1-3.75c1.38 0 2.48-1 2.48-3.17 0-1.73-1-2.59-2-2.59a2.82 2.82 0 0 0-1.44.35v5.29a3.3 3.3 0 0 0 .94.12ZM228.31 56.93a2.61 2.61 0 0 1 2.7 2.92v1h-4.6c0 1.76 1 2.77 2.3 2.77a4 4 0 0 0 2.19-.68 1.38 1.38 0 0 1 .07.41c0 .71-1 1.36-2.68 1.36a3.28 3.28 0 0 1-3.21-3.57c-.02-2.71 1.61-4.21 3.23-4.21Zm1.45 3.07c0-1.53-.65-2.27-1.57-2.27a2.18 2.18 0 0 0-1.76 2.27ZM231.7 64.21c.4-.15.82-.47.82-.84v-9.06l-1-.42v-.34a7.41 7.41 0 0 1 1.86-.28h.5l-.08.87v9.67l.87.23v.3a5 5 0 0 1-1.8.27 4.05 4.05 0 0 1-1.16-.13ZM239.86 60.43V60c0-1.68-.4-2-1.38-2a3.33 3.33 0 0 0-2.34 1 3.57 3.57 0 0 1 0-.47c0-1 .73-1.58 2.56-1.58 1.57 0 2.5.8 2.5 2.09 0 .34 0 1.13-.07 1.58l-.13 2.5a2 2 0 0 0 .62.8 3.35 3.35 0 0 1-1 .8 2.11 2.11 0 0 1-.72-.76 3.21 3.21 0 0 1-2.1.75 1.79 1.79 0 0 1-2-1.74c.02-1.37 1.51-2.54 4.06-2.54Zm-1.48 3.34a3.22 3.22 0 0 0 1.48-.42v-2.18c-1.76 0-2.7.73-2.7 1.57 0 .63.42 1.03 1.22 1.03ZM243.31 58.1l-.89-.43v-.33a6.79 6.79 0 0 1 1.74-.3h.52l-.1.87v3.53c0 1.64.52 2.17 1.52 2.17a3.07 3.07 0 0 0 1.53-.45V58.1l-.91-.43v-.33a7 7 0 0 1 1.76-.3h.52l-.09.87v5.28a2.6 2.6 0 0 0 .59.81 3.91 3.91 0 0 1-1.05.74 2 2 0 0 1-.73-.91 3.66 3.66 0 0 1-2.25.82c-1.32 0-2.15-.76-2.15-2.56ZM251.24 60.22v-2.08h-.85v-.51l1.72-1.63.52-.07-.07 1.41h2.06l-.11.84h-2v3.83c0 1.26.38 1.7 1 1.7a1.89 1.89 0 0 0 1.15-.41l.16.07c-.07.92-.61 1.38-1.68 1.38-1.24 0-1.85-.65-1.85-2.17-.11-.82-.07-1.64-.05-2.36ZM258.9 56.92a3.38 3.38 0 0 1 3.4 3.61 3.88 3.88 0 0 1-3.64 4.19 3.35 3.35 0 0 1-3.41-3.61c0-2.55 1.75-4.19 3.65-4.19Zm-.15 6.91c1.05 0 2.14-1 2.14-3.15 0-1.83-1-2.84-2.08-2.84s-2.14 1.07-2.14 3.14c-.01 1.87.98 2.85 2.08 2.85ZM263.31 64.21c.41-.15.83-.47.83-.84V58.1l-1-.42v-.34a7.48 7.48 0 0 1 1.87-.28h.38v1.09l.43-.48a1.83 1.83 0 0 1 1.37-.7c.54 0 .81.23.81.68a2.18 2.18 0 0 1-.24.94 1.6 1.6 0 0 0-1-.35 1.93 1.93 0 0 0-1.37.63v5l1.07.23v.3a5.28 5.28 0 0 1-1.93.27 4.39 4.39 0 0 1-1.25-.14ZM268.84 64.21c.42-.15.83-.47.83-.84V58.1l-1-.42v-.33a7.43 7.43 0 0 1 1.85-.29h.5l-.08.84v5.93l.86.23v.3a4.82 4.82 0 0 1-1.79.27 4.21 4.21 0 0 1-1.17-.14v-.28Zm.65-9.49a.88.88 0 0 1 .89-.92.8.8 0 0 1 .82.84.91.91 0 0 1-.87 1 .82.82 0 0 1-.84-.92ZM273.32 60.22l.05-2.08h-.86v-.51l1.67-1.63.52-.07-.07 1.41h2.06l-.11.84h-2v3.83c0 1.26.38 1.7.95 1.7a1.91 1.91 0 0 0 1.15-.41l.14.07c-.06.92-.6 1.38-1.67 1.38-1.25 0-1.86-.65-1.86-2.17-.01-.82.02-1.64.03-2.36ZM280.58 56.93a2.6 2.6 0 0 1 2.69 2.92v1h-4.59c0 1.76 1 2.77 2.3 2.77a4 4 0 0 0 2.19-.68 1.38 1.38 0 0 1 .07.41c0 .71-1 1.36-2.68 1.36a3.28 3.28 0 0 1-3.21-3.57c-.03-2.71 1.65-4.21 3.23-4.21ZM282 60c0-1.53-.65-2.27-1.57-2.27A2.18 2.18 0 0 0 278.7 60ZM284.3 64.21c.42-.15.82-.47.82-.84V58.1l-1-.42v-.33a7.49 7.49 0 0 1 1.86-.29h.5l-.08.84v5.93l.86.23v.3a4.88 4.88 0 0 1-1.8.27 4.19 4.19 0 0 1-1.16-.14v-.28Zm.66-9.49a.88.88 0 0 1 .89-.92.8.8 0 0 1 .82.84.91.91 0 0 1-.87 1 .81.81 0 0 1-.8-.92ZM288.79 60.22v-2.08H288v-.51l1.67-1.63.51-.07-.07 1.41h2.06l-.11.84h-2v3.83c0 1.26.38 1.7 1 1.7a1.87 1.87 0 0 0 1.15-.41l.15.07c-.07.92-.61 1.38-1.68 1.38-1.24 0-1.85-.65-1.85-2.17-.09-.82-.05-1.64-.04-2.36Z"/>
+      </svg>
+    </a>
+  </div>
+
+
+  </div></div><div id="l-header__bottom" class="l-header__bottom">
+        <div id="l-header__secondary-menu" class="l-header__secondary-menu"><button id="l-header__menu-button" class="l-header__menu-button l-header__menu-button--collapsed" aria-controls="l-header__expandable-menu-wrapper" aria-expanded="false">
+      <div class="l-header__menu-button--icon-wrapper" aria-hidden="true">
+        <div class="l-header__menu-button--icon l-header__menu-button--icon-first"></div>
+        <div class="l-header__menu-button--icon l-header__menu-button--icon-second"></div>
+        <div class="l-header__menu-button--icon l-header__menu-button--icon-third"></div>
+      </div>
+      <span class="l-header__menu-button--label" aria-hidden="true">Menu</span>
+      <span id="l-header__menu-button--expand-text" class="l-header__menu-button--expand-text visually-hidden">Open menu and search</span>
+      <span id="l-header__menu-button--collapse-text" class="l-header__menu-button--collapse-text visually-hidden hidden">Close menu and search</span>
+      <svg class="icon icon__search search__button-icon" width="22" height="22" aria-hidden="true" focusable="false" role="img">
+        <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-search"></use>
+      </svg>
+    </button>
+
+    <div id="l-header__expandable-menu-wrapper" class="l-header__expandable-menu-wrapper l-header__expandable-menu-wrapper--collapsed">
+        
+
+
+<nav id="menu-header" class="menu-header" aria-labelledby="menu-header__heading">
+  
+
+<h2 id="menu-header__heading" class="visually-hidden h2">Menu</h2>
+      
+
+    
+                          
+        
+<ul class="menu-header__ul">
+                      
+
+<li class="menu-header__li">
+      <a class="menu-header__link"
+    href="https://kansspelautoriteit.nl/voor-zakelijke-aanbieders">Voor zakelijke aanbieders</a>
+      </li>
+                    
+
+<li class="menu-header__li">
+      <a class="menu-header__link"
+    href="https://kansspelautoriteit.nl/zelf-kansspel-organiseren">Zelf kansspel organiseren</a>
+      </li>
+                    
+
+<li class="menu-header__li">
+      <a class="menu-header__link"
+    href="https://kansspelautoriteit.nl/aanpak-misstanden">Aanpak misstanden</a>
+      </li>
+                    
+
+<li class="menu-header__li">
+      <a class="menu-header__link"
+    href="https://kansspelautoriteit.nl/voor-spelers">Voor spelers</a>
+      </li>
+              </ul>
+  
+
+
+  </nav>
+
+
+<nav id="dvg-additional-menu-secondary-menu" class="additional-menu dvg-additional-menu-secondary-menu" aria-labelledby="dvg-additional-menu-secondary-menu__header"><h2 id="dvg-additional-menu-secondary-menu__header" class="visually-hidden h2">Additioneel menu</h2><ul class="additional-menu__ul"><li class="additional-menu__li"><a href="https://kansspelautoriteit.nl/over-ons" class="additional-menu__link">Over ons</a></li><li class="additional-menu__li"><a href="https://kansspelautoriteit.nl/contact" class="additional-menu__link">Contact</a></li><li class="additional-menu__li"><a href="https://koaportaal.nl/" class="additional-menu__link" target="_blank" rel="noopener noreferrer">Inlog Koa</a></li><li class="additional-menu__li"><a href="https://kansspelautoriteit.nl/netherlands-gambling-authority" class="additional-menu__link">English</a></li></ul></nav>
+
+
+  <nav id="header-button" class="header-button" >
+    
+        
+          
+      </nav>
+
+<div class="views-exposed-form views-exposed-form-search-search bef-exposed-form block block--search block--search-header" data-drupal-selector="views-exposed-form-search-search" id="block-toptasks-sub-theme-ksa-search-header">
+  
+      <h2 class="h2 visually-hidden">Zoeken</h2>
+    
+      <form action="/zoeken" method="get" id="views-exposed-form-search-search" accept-charset="UTF-8" novalidate>
+  
+<div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-searchtext form-item-searchtext">
+              
+<label for="edit-searchtext" class="label label--default">Waar bent u naar op zoek?        <svg class="icon icon__asterisk form-required__asterisk" width="16" height="16" aria-label="Verplicht" focusable="false" role="img">
+      <title>Verplicht</title>
+      <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-asterisk"></use>
+    </svg>
+  </label>                                            <div class="form-item__input"><input placeholder="Waar bent u naar op zoek?" data-drupal-selector="edit-searchtext" type="text" id="edit-searchtext" name="searchtext" value="" size="30" maxlength="128" class="form-text input"/>
+</div>
+                                                                    </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><button data-twig-suggestion="search_results_submit" class="button search__button button js-form-submit form-submit" data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search">
+      <span class="search__button-toggle-text search__button-toggle-text--open visually-hidden">Open </span>
+    <span class="search__button-text">Zoeken</span>
+        <svg class="icon icon__search search__button-icon" width="22" height="22" aria-hidden="true" focusable="false" role="img">
+      <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-search"></use>
+    </svg>
+  </button>
+
+</div>
+
+
+</form>
+
+  </div>
+
+
+    </div></div>
+      </div></div></header>
+
+  <div class="l-header--shadow"><div class="l-header--shadow__inner"></div></div><section class="l-hero l-root l-root--default">        
+<div class="views-element-container block block--highlighted-content-hero" id="block-toptasks-sub-theme-ksa-highlighted-links">
+        
+        
+        
+  
+    
+      
+    
+
+
+
+
+<div class="pt--highlighted-content-hero--pagetitle-hidden pt pt--highlighted-content-hero">
+<div class="pt__inner pt__inner--highlighted-content-hero">
+
+  
+
+<h2 class="h2 highlighted-content-hero__title">Kansspelautoriteit</h2>
+
+
+<div class="pt pt--text-limited">
+
+<div class="text-long"><p><span>Wij zien toe op betrouwbare kansspelen, transparante aanbieders die zich aan de regels houden en een goede bescherming van spelers.</span></p></div>
+</div>
+
+</div>
+</div>
+
+          
+
+    </div>
+
+
+  </section><div class="l-messages l-root">        <div data-drupal-messages-fallback class="hidden"></div>
+
+
+  </div><main class="l-main l-root" id="l-main" role="main"><div class="l-content">    
+<div id="block-toptasks-sub-theme-ksa-content" class="block">
+      
+        
+        
+
+
+
+
+
+
+
+
+
+<article class="node--full-width entity-responsive-background-image--active node node--page node--full node--page--full">
+          
+<header class="node__header">
+    <h1 class="node__h1 visually-hidden" id="pagetitle">Home</h1>
+  </header><div class="node__second-above">
+
+
+    
+<nav id="menu-toptasks" class="menu-toptasks menu-toptasks-default" aria-label="Onderwerpen">
+                  <h2 id="menu-toptasks__title" class="visually-hidden">Onderwerpen</h2>
+                          <div id="menu-toptasks__highlight-wrapper" class="menu-toptasks__highlight-wrapper">
+                        <ul id="menu-toptasks__ul--highlight" class="menu-toptasks__ul menu-toptasks__ul--highlight"
+                      aria-label="Highlighted Subjects"
+          ><li class="menu-toptasks__li menu-toptasks__li--highlight">
+
+
+
+
+
+
+
+
+
+
+    <article class="node node--page node--highlighted node--page--highlighted">
+          
+
+   <svg  width="56" height="56" class="node--highlighted__icon" aria-hidden="true" focusable="false" role="img"><use xlink:href="/profiles/contrib/dvg/modules/dvg_entity_icon/images/icons-task-default/icons-task-default.svg#icon-venture"></use></svg>
+  <h3 class="node--highlighted__title"><a href="https://kansspelautoriteit.nl/voor-zakelijke-aanbieders" hreflang="nl">Voor zakelijke aanbieders</a></h3>
+
+<p class="node--teaser__text">Bent u zakelijk aanbieder van kansspelen? Bekijk wat er nodig is om een vergunning te krijgen of om uw vergunning te behouden.</p>
+
+      </article>
+</li><li class="menu-toptasks__li menu-toptasks__li--highlight">
+
+
+
+
+
+
+
+
+
+
+    <article class="node node--page node--highlighted node--page--highlighted">
+          
+
+   <svg  width="56" height="56" class="node--highlighted__icon" aria-hidden="true" focusable="false" role="img"><use xlink:href="/profiles/contrib/dvg/modules/dvg_entity_icon/images/icons-social-map/icons-social-map.svg#icon-money-debts-handle"></use></svg>
+  <h3 class="node--highlighted__title"><a href="https://kansspelautoriteit.nl/zelf-kansspel-organiseren" hreflang="nl">Zelf kansspel organiseren</a></h3>
+
+<p class="node--teaser__text">Wilt u zelf een kansspel organiseren, zoals een loterij voor uw vereniging, een bingo of een pokertoernooi? Dan wordt u een aanbieder van een gokspel. Wij vertellen u wat de regels hiervoor zijn en of u een vergunning moet aanvragen.</p>
+
+      </article>
+</li><li class="menu-toptasks__li menu-toptasks__li--highlight">
+
+
+
+
+
+
+
+
+
+
+    <article class="node node--page node--highlighted node--page--highlighted">
+          
+
+   <svg  width="56" height="56" class="node--highlighted__icon" aria-hidden="true" focusable="false" role="img"><use xlink:href="/profiles/contrib/dvg/modules/dvg_entity_icon/images/icons-social-map/icons-social-map.svg#icon-domestic-violence"></use></svg>
+  <h3 class="node--highlighted__title"><a href="https://kansspelautoriteit.nl/aanpak-misstanden" hreflang="nl">Aanpak misstanden</a></h3>
+
+<p class="node--teaser__text">U mag geen spel organiseren waarbij de speler gokt op de uitkomst als u daar geld aan verdient. Tenzij u een vergunning heeft. Iemand met een vergunning houdt zich aan regels. Gaat dit mis? Dan grijpen wij in.</p>
+
+      </article>
+</li><li class="menu-toptasks__li menu-toptasks__li--highlight">
+
+
+
+
+
+
+
+
+
+
+    <article class="node node--page node--highlighted node--page--highlighted">
+          
+
+   <svg  width="56" height="56" class="node--highlighted__icon" aria-hidden="true" focusable="false" role="img"><use xlink:href="/profiles/contrib/dvg/modules/dvg_entity_icon/images/icons-social-map/icons-social-map.svg#icon-money-debts-2"></use></svg>
+  <h3 class="node--highlighted__title"><a href="https://kansspelautoriteit.nl/voor-spelers" hreflang="nl">Voor spelers</a></h3>
+
+<p class="node--teaser__text">Wilt u meedoen aan een loterij, gokken in een casino, online of op een automaat? Gokbedrijven in Nederland moeten zich aan regels houden. Zodat u veilig speelt.</p>
+
+      </article>
+</li></ul>
+                      </div>
+                          <div id="menu-toptasks__standard-wrapper" class="menu-toptasks__standard-wrapper menu-toptasks__standard-wrapper--with-highlighted">
+                        <ul id="menu-toptasks__ul--standard" class="menu-toptasks__ul menu-toptasks__ul--standard menu-toptasks__ul--teaser"
+          aria-label="Andere onderwerpen"><li class="menu-toptasks__li menu-toptasks__li--teaser">
+
+
+  <article class="node node--page node--teaser node--page--teaser">
+
+      
+                  
+<h3 class="node--teaser__title"><a class="node--teaser__link"
+    href="https://kansspelautoriteit.nl/openovergokken">OpenOverGokken<svg class="node--teaser__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img"><use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use></svg></a></h3>            
+              
+
+<p class="node--teaser__text">Bent u op zoek naar informatie over gokken? Maakt u zich zorgen over uw eigen gokgedrag? Of over dat van iemand anders die te veel gokt? Heeft u het gevoel dat u hulp kunt gebruiken of wilt u praten met iemand? Kijk dan op OpenOverGokken (voorheen Loket Kansspel).</p>
+
+      
+  </article>
+</li><li class="menu-toptasks__li menu-toptasks__li--teaser">
+
+
+  <article class="node node--page node--teaser node--page--teaser">
+
+      
+                  
+<h3 class="node--teaser__title"><a class="node--teaser__link"
+    href="https://kansspelautoriteit.nl/stel-een-vraag-doe-een-melding-over-een-kansspel">Stel een vraag of doe een melding over een kansspel<svg class="node--teaser__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img"><use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use></svg></a></h3>            
+              
+
+<p class="node--teaser__text">Heeft u een vraag over kansspelen, aanbieders of over het cruksregister en/of uw gokstop? Komt u zaken tegen, zoals illegaal aanbod, oneerlijk spel of oplichting? Geef het door via onze contactformulieren.</p>
+
+      
+  </article>
+</li></ul>
+                      </div>
+              </nav></div><div class="node__second">
+
+
+
+
+
+<div class="pt--grid pt--grid-2 pt--style-default pt pt--wrapper pt--block-wrapper pt--block-wrapper--default">
+  <div class="pt--wrapper__inner pt__inner pt__inner--block-wrapper pt__inner--block-wrapper--default">
+
+  
+
+<h2 class="visually-hidden h2 block-wrapper__title">Meer links</h2>
+<div class="pt--grid__wrapper">
+
+<div class="pt pt--link-block">
+
+<div  class="link-block__title-wrapper">
+    
+  
+
+<h3 class="h3 h2 link-block__title"><a href="https://kansspelautoriteit.nl/voor-zakelijke-aanbieders">Zakelijk kansspelen aanbieden</a></h3>
+  </div><ul class="link-block__ul">
+      <li class="link-block__li">
+              <a class="link-block__link" href="https://kansspelautoriteit.nl/online-kansspel-aanbieden">Vergunning online kansspel          <svg class="link-block__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img">
+            <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use>
+          </svg>
+                  </a>
+          </li>
+      <li class="link-block__li">
+              <a class="link-block__link" href="https://kansspelautoriteit.nl/exploitatievergunning-aanvragen-wijzigen-beeindigen">Exploitatievergunning          <svg class="link-block__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img">
+            <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use>
+          </svg>
+                  </a>
+          </li>
+      <li class="link-block__li">
+              <a class="link-block__link" href="https://kansspelautoriteit.nl/eenmalige-loterij-organiseren">Vergunning eenmalige loterij          <svg class="link-block__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img">
+            <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use>
+          </svg>
+                  </a>
+          </li>
+      <li class="link-block__li">
+              <a class="link-block__link" href="https://kansspelautoriteit.nl/meerjarige-loterij-aanbieden">Vergunning meerjarige loterij          <svg class="link-block__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img">
+            <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use>
+          </svg>
+                  </a>
+          </li>
+  </ul>
+
+</div>
+
+
+
+
+
+<section class="pt--style-default pt pt--wrapper pt--call-to-action pt--call-to-action--default">
+  <div class="pt--call-to-action--one-column pt--wrapper__inner pt__inner pt__inner--call-to-action pt__inner--call-to-action--default">
+
+  
+
+<h3 class="h3">Verleende vergunningen</h3>
+<div class="text-long call-to-action__text"><p>Online of offline gokken? Check eerst of de aanbieder een vergunning heeft.</p></div>
+
+
+<a href="https://kansspelautoriteit.nl/kansspelwijzer"  class="button button--primary button--cta">Kansspelwijzer<svg class="icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img"><use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use></svg></a>
+</div>
+</section>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+<section class="pt--style-primary pt pt--wrapper pt--view pt--view--default">
+  <div class="pt--wrapper__inner pt__inner pt__inner--view pt__inner--view--default">
+
+  
+
+<h2 class="h2">Laatste nieuwsberichten</h2>
+<div class="views-element-container">
+
+
+<div class="view view--news view--news-teaser js-view-dom-id-936cef2299db4c34bf9faa1a3c8cb15528e9bb952425c4f338f4dd62d80fbe1c view--id-news view--display-id-block_news_teaser">
+  
+    
+      
+      <div class="view__content"><div class="news-teaser view--teaser">
+  
+  <ul class="news-teaser__ul view--teaser__ul">
+
+          <li class="news-teaser__li view--teaser__li">
+
+
+  <article class="node node--news node--teaser node--news--teaser">
+
+      
+                  
+<h3 class="node--teaser__title"><a class="node--teaser__link"
+    href="https://kansspelautoriteit.nl/ksa-spreekt-holland-casino-en-vbet-aan-op-verboden-wedaanbod">Ksa spreekt Holland Casino en Vbet aan op verboden wedaanbod<svg class="node--teaser__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img"><use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use></svg></a></h3>            
+              
+
+<div class="node__publication-date field__item"><time datetime="2026-04-24T12:00:00Z">24 april 2026</time>
+</div>
+<p class="node--teaser__text">De Kansspelautoriteit (Ksa) heeft Holland Casino Online en Vbet aangesproken op het aanbieden van weddenschappen op eigen doelpunten. Dergelijke weddenschappen zijn niet toegestaan, omdat eigen doelpunten worden gezien als een negatieve gebeurtenis met een verhoogd risico op matchfixing.</p>
+
+      
+  </article>
+</li>
+          <li class="news-teaser__li view--teaser__li">
+
+
+  <article class="node node--news node--teaser node--news--teaser">
+
+      
+                  
+<h3 class="node--teaser__title"><a class="node--teaser__link"
+    href="https://kansspelautoriteit.nl/ksa-ondersteunt-gemeenten-met-vernieuwde-wegwijzer-speelautomaten">Ksa ondersteunt gemeenten met vernieuwde Wegwijzer Speelautomaten<svg class="node--teaser__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img"><use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use></svg></a></h3>            
+              
+
+<div class="node__publication-date field__item"><time datetime="2026-04-22T12:00:00Z">22 april 2026</time>
+</div>
+<p class="node--teaser__text">De Kansspelautoriteit (Ksa) heeft de Wegwijzer Speelautomaten voor Gemeenten bijgewerkt. De wegwijzer geeft gemeenten praktische handvatten voor toezicht en handhaving op kansspelen zoals bijvoorbeeld speelautomaten.</p>
+
+      
+  </article>
+</li>
+          <li class="news-teaser__li view--teaser__li">
+
+
+  <article class="node node--news node--teaser node--news--teaser">
+
+      
+                  
+<h3 class="node--teaser__title"><a class="node--teaser__link"
+    href="https://kansspelautoriteit.nl/kansspelautoriteit-maakt-inschrijving-cruks-voor-bewindvoerders-eenvoudiger">Kansspelautoriteit maakt inschrijving in Cruks voor bewindvoerders eenvoudiger<svg class="node--teaser__link-icon icon icon__chevron-inline" width="9" height="16" aria-hidden="true" focusable="false" role="img"><use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-right"></use></svg></a></h3>            
+              
+
+<div class="node__publication-date field__item"><time datetime="2026-04-21T12:00:00Z">21 april 2026</time>
+</div>
+<p class="node--teaser__text">De Kansspelautoriteit (Ksa) heeft het voor bewindvoerders eenvoudiger gemaakt om cliënten met gokproblemen in te schrijven in het Centraal Register Uitsluiting Kansspelen (Cruks). Bewindvoerders kunnen voortaan sneller hun cliënten in Cruks inschrijven, omdat het proces is vergemakkelijkt. </p>
+
+      
+  </article>
+</li>
+    
+  </ul>
+
+</div>
+</div>
+  
+      <div class="more-link views__more-link"><a href="https://kansspelautoriteit.nl/nieuws" class="more-link__link">Meer nieuws</a></div>
+    </div>
+</div>
+
+</div>
+</section>
+</div>
+      </article>
+
+  </div>
+
+
+</div></main><footer class="l-footer l-root" aria-labelledby="l-footer__title" role="contentinfo">
+    <h2 id="l-footer__title" class="l-footer__title visually-hidden">Algemene informatie</h2><div class="l-footer__outer l-footer__outer--second l-root--default"><div class="l-footer__inner l-footer__inner--second">        
+
+<div id="block-toptasks-sub-theme-ksa-dvgfooterfirst" class="block block--footer-first">
+      
+        
+        
+
+
+
+<div class="pt pt--text">
+
+<div class="text-long"><h3>Kansspelautoriteit<br><em>Veilig Spelen</em></h3><p>&nbsp;</p></div>
+</div>
+
+
+  </div>
+
+
+<div id="block-toptasks-sub-theme-ksa-dvgfootersecond" class="block block--footer-second">
+      
+        
+        
+
+
+
+<div class="pt pt--text">
+
+<div class="text-long"><h3>Snel naar</h3><ul><li><a href="https://kansspelautoriteit.nl/over-ons">Over ons</a></li><li><a href="https://kansspelautoriteit.nl/contact">Contact</a></li><li><a href="https://kansspelautoriteit.nl/gemeenten-en-kansspelen">Voor gemeenten</a></li></ul></div>
+</div>
+
+
+  </div>
+
+
+<div id="block-toptasks-sub-theme-ksa-socialmedia-menu" class="block block--footer-social-media">
+      
+          <h3 id="social__heading"  class="h3 social__heading">Social</h3>
+        
+        <ul class="social__ul"  aria-labelledby="social__heading" >
+<li class="social__li social__li--linkedin">
+  <a class="social__link social__link--linkedin" href="https://www.linkedin.com/company/de-kansspelautoriteit">
+    
+          <svg class="social__icon social__icon--linkedin icon icon__linkedin" aria-hidden="true" focusable="false" role="img" width="1em" height="1em">
+        <title>LinkedIn</title>
+                          <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-social-linkedin"></use>
+                      </svg>
+              <span class="social__text social__text--linkedin">LinkedIn<span class="social__text-sitename visually-hidden">
+          Kansspelautoriteit</span>
+      </span>
+          </a>
+</li>
+
+<li class="social__li social__li--instagram">
+  <a class="social__link social__link--instagram" href="https://www.instagram.com/kansspelautoriteit">
+    
+          <svg class="social__icon social__icon--instagram icon icon__instagram" aria-hidden="true" focusable="false" role="img" width="1em" height="1em">
+        <title>Instagram</title>
+                          <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-social-instagram"></use>
+                      </svg>
+              <span class="social__text social__text--instagram">Instagram<span class="social__text-sitename visually-hidden">
+          Kansspelautoriteit</span>
+      </span>
+          </a>
+</li>
+
+<li class="social__li social__li--facebook">
+  <a class="social__link social__link--facebook" href="https://www.facebook.com/kansspelautoriteit">
+    
+          <svg class="social__icon social__icon--facebook icon icon__facebook" aria-hidden="true" focusable="false" role="img" width="1em" height="1em">
+        <title>Facebook</title>
+                          <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-social-facebook"></use>
+                      </svg>
+              <span class="social__text social__text--facebook">Facebook<span class="social__text-sitename visually-hidden">
+          Kansspelautoriteit</span>
+      </span>
+          </a>
+</li>
+</ul>
+  </div>
+
+
+<div id="block-toptasks-sub-theme-ksa-dvgfooterthird" class="block block--footer-third">
+      
+        
+        
+
+
+
+<div class="pt pt--text">
+
+<div class="text-long"><h3>Contact met ons opnemen?</h3><p><span>Maak gebruik van ons </span><a href="https://kansspelautoriteit.nl/stel-een-vraag-doe-een-melding-over-een-kansspel">contactformulier</a><span> of bel de informatielijn op werkdagen tussen 9.00 - 13.00 uur via </span><a href="tel:0703021300">070 302 13 00</a><span>, keuze 1.</span></p></div>
+</div>
+
+
+  </div>
+
+
+  </div></div><div class="l-footer__outer l-footer__outer--third l-root--default"><div class="l-footer__inner l-footer__inner--third">        
+
+
+<nav id="menu-footer" class="menu-footer" aria-labelledby="menu-footer__heading">
+  
+      
+
+<h3 id="menu-footer__heading" class="visually-hidden h3">More info</h3>  
+      
+    
+                          
+        
+<ul class="menu-footer__ul">
+                      
+
+<li class="menu-footer__li">
+      <a class="menu-footer__link"
+    href="https://kansspelautoriteit.nl/toegankelijkheid">Toegankelijkheid</a>
+      </li>
+                    
+
+<li class="menu-footer__li">
+      <a class="menu-footer__link"
+    href="https://kansspelautoriteit.nl/privacyverklaring">Privacy</a>
+      </li>
+                    
+
+<li class="menu-footer__li">
+      <a class="menu-footer__link"
+    href="https://kansspelautoriteit.nl/cookies">Cookies</a>
+      </li>
+                    
+
+<li class="menu-footer__li">
+      <a class="menu-footer__link"
+    href="https://kansspelautoriteit.nl/disclaimer">Disclaimer</a>
+      </li>
+              </ul>
+  
+
+
+  </nav>
+
+
+  </div></div></footer></div>
+
+  </div>
+
+    
+    <a href="#start" id="back-to-top" class="back-to-top">
+      <span class="back-to-top__inner">
+        <span class="back-to-top__text visually-hidden">Terug naar boven</span>
+        <svg class="back-to-top__icon icon icon__chevron-block" width="16" height="9" aria-hidden="true" focusable="false" role="img">
+          <use xlink:href="/themes/contrib/toptasks_base_theme/dist/images/sprite.svg#icon-chevron-up"></use>
+        </svg>
+      </span>
+    </a>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/1","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"nl"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJyFkWGSgyAMhS8E0j0REzQqNUKGQKt7-qXVamenO_sjw3uPLwwQhzljsrhwFOxs76laMQMGTEDKEXyvxvnYwBUW1UaKycXFdNhDoXwE1gfyAc0vr3DJdZ1MlwoDNbtVPbSmVlPrXVumMvhwRDOk6SqKIcGQgEd5nXMmTQlcHHkZsVPs736ynKI5lJXgmTErjkRHe9X6cRFRCYVjEH9Dm8ER7j9gzlw_cyWrZJyNA0GVI2eQSezD2TzijEYQUjv2Mc3_bOvIGD4yr0yPCB0mLXkl1F8f2Ru0ENpV96U-ZQMvlz9Qj3fR-2RPQorbADsJmIGiq_N-slvHNvH3YI5dIfwBfC3bqQ","theme":"toptasks_sub_theme_ksa","theme_token":null},"ajaxTrustedUrl":{"\/zoeken":true},"colorbox":{"transition":"elastic","speed":200,"opacity":0.85,"slideshow":false,"slideshowAuto":true,"slideshowSpeed":2500,"slideshowStart":"Start de slideshow","slideshowStop":"Stop de slideshow","current":"{current} van {total}","previous":"Vorige afbeelding","next":"Volgende afbeelding","close":"Sluit galerij","overlayClose":true,"returnFocus":true,"maxWidth":"98%","maxHeight":"98%","initialWidth":"300","initialHeight":"250","fixed":true,"scrolling":true,"mobiledetect":false,"mobiledevicewidth":"900px"},"fac":{"fac_search_api":{"id":"fac_search_api","jsonFilesPath":"\/sites\/default\/files\/fac-json\/fac_search_api\/nl\/M1ZtQL9lyhaivsvtj4ekiarlvS51ZWqQlUOnD_qgp1s\/","inputSelectors":".block--search .form-text,.js-search-fac .form-text","keyMinLength":3,"keyMaxLength":15,"breakpoint":0,"emptyResult":"Begin met typen om resultaten te tonen.","allResultsLink":true,"allResultsLinkThreshold":0,"highlightingEnabled":true,"resultLocation":""}},"data":{"extlink":{"extTarget":false,"extTargetNoOverride":false,"extNofollow":false,"extNoreferrer":false,"extFollowNoOverride":false,"extClass":"ext","extLabel":"(link is extern)","extImgClass":false,"extSubdomains":false,"extExclude":"","extInclude":"","extCssExclude":".open-readspeaker-ui","extCssExplicit":"","extAlert":false,"extAlertText":"Deze link opent de externe website in een nieuw tabblad.","mailtoClass":"0","mailtoLabel":"(link stuurt e-mail)","extUseFontAwesome":false,"extIconPlacement":"append","extFaGenericClasses":"extlink","extFaLinkClasses":"fa fa-external-link","extFaMailtoClasses":"fa fa-envelope-o","extSvgGenericClasses":"extlink","extSvgLinkClasses":"extlink--url","extSvgMailtoClasses":"extlink--mailto","whitelistedDomains":[]}},"views":{"ajax_path":"\/views\/ajax","ajaxViews":{"views_dom_id:936cef2299db4c34bf9faa1a3c8cb15528e9bb952425c4f338f4dd62d80fbe1c":{"view_name":"news","view_display_id":"block_news_teaser","view_args":"","view_path":"\/node\/1","view_base_path":"feed\/rss\/nieuws","view_dom_id":"936cef2299db4c34bf9faa1a3c8cb15528e9bb952425c4f338f4dd62d80fbe1c","pager_element":0,"viewsreference":{"compressed":"eJyNVF1vqzAM_S8896HddLWtf-XqynLBMGshQYlhQ1P_-5wCpYWw3gc-fM6x45gTvrMCBbPjd1ayEfJwMq4C6sgKWPoMkKNQ5XwfJa_ZUa9d9hRf9HbeTVlDwqy1rTFXsjFob7i__65MaE-BhWJtsM7qy_icK2Mu3BEMsv0uy40LbCvQthV1Xi4oWTwZgjGnwxxt3l-YewjQE4Irgb4a8sKB7vq5Jq4xyJ0Vr91ojzqCklBaT8XcghAGldfOExi2H9nxoN22QVwNumhxy8QKPgQoSSuwVr5UCML5R6_i0BoB3XAdpkmOxRus2KLwmDB2KFiFoeXkciAshoZFXVkGkqmq4Zrjfp6VGUUD8a4FyE-RrjoH6Ku21o89xOdp9DoIEtEPE268dPftUuDuseseKrZsloaTBkpgm5bawP_HaI8layMugd9sucWs3LqIt22axlNeX0MLe95FSUMnsI0zkUQfuf83dnUaF_F8VIbn-ge2BM7x2PjoVr1YepC-iTIFsfLYvGdLARdKH573f15mqmQyBVishxVi0DF96iZKUkFOs9RTx0FnNtR5fTs8vVzajDlxQFCQiT_6_fkHlB0wpA"}}}},"field_group":{"html_element":{"mode":"default","context":"view","settings":{"classes":"link-block__title-wrapper","show_empty_fields":false,"id":"","element":"div","show_label":false,"label_element":"h3","label_element_classes":"","attributes":"","effect":"none","speed":"fast"}}},"piwik_pro":{"piwik_domain":"https:\/\/kansspelautoriteit.containers.piwik.pro\/","site_id":"984ec3ed-3457-4c49-89f1-92af36670811","data_layer":"dataLayer"},"csp":{"nonce":"3V4UCBkLn2bg8acEmF10Ng"},"user":{"uid":0,"permissionsHash":"303278e64943681e97268fb6e487357e46ff029a65f5874a4ed30ff286ccaf85"}}</script>
+<script src="/sites/default/files/js/js_phk5n1erPmbldouU5W4S-SJiHCTD7VIx2ZE5p3_y8AE.js?scope=footer&amp;delta=0&amp;language=nl&amp;theme=toptasks_sub_theme_ksa&amp;include=eJxdT0EOwyAM-xArT4pCm3YZKSACK9vrh7qqq3awYluOJTsqhTJQS1FpgpmlS7ULBcooxgm-X9ZxHPCBzYxRYnax2YlmrFJOAzgIB7J_2lAr_Xo75ZpQhkOaGUfbMXRcOSSpC4fTWjH7h5rEG3tIOdqTgQZOiYopMRVUr-BQCcqdVrJPpk1vx5RfQqu7pKDXLRJdH7nnv1_7zA9Qx2vn"></script>
+
+  </body>
+</html>

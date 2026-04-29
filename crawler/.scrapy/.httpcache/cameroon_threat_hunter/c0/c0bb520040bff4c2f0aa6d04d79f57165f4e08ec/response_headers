@@ -1,0 +1,22 @@
+Date: Wed, 29 Apr 2026 05:04:26 GMT
+Content-Type: text/html; charset=UTF-8
+Content-Encoding: gzip
+Cf-Ray: 9f3bc41629ca4920-LOS
+Cf-Cache-Status: DYNAMIC
+Cache-Control: public, max-age=0, s-maxage=3600
+Link: <https://xyls.nl/wp-json/>; rel="https://api.w.org/", <https://xyls.nl/wp-json/wp/v2/pages/2>; rel="alternate"; title="JSON"; type="application/json", <https://xyls.nl/>; rel=shortlink
+Vary: Accept-Encoding
+Cache-Tag: 78afb19b-58e8-41c4-965f-2e3ba43241c2,ff83dd1a84bcdf993b54ba1ea39d4c22014bc17ff714b614d46deca323e58d1f
+Ki-Cf-Cache-Status: SAVING
+X-Content-Type-Options: nosniff
+X-Edge-Location-Klb: 1
+Ki-Cache-Tag: 78afb19b-58e8-41c4-965f-2e3ba43241c2,ff83dd1a84bcdf993b54ba1ea39d4c22014bc17ff714b614d46deca323e58d1f
+Ki-Cache-Type: None
+Ki-Edge: v=27.1.0;mv=99.9.9
+Ki-Origin: g1p
+X-Kinsta-Cache: HIT
+X-Pingback: https://xyls.nl/xmlrpc.php
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=UGHCnCbxQeAq70rxI10mhOpSNKjpb5cUHADK81k48gHrFuxnxplEvpxRdsdHpjYMWIig91QlnXpvf3Hu3QSYnT%2FR1On%2FIx2RHcVJ%2BD5PjRkXXc1Wkfg7U3g%3D"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+Server: cloudflare
+Alt-Svc: h3=":443"; ma=86400

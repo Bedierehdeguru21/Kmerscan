@@ -1,0 +1,19 @@
+Content-Length: 30537
+Date: Wed, 29 Apr 2026 05:03:28 GMT
+Server: Apache/2
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+Referrer-Policy: strict-origin-when-cross-origin
+Cross-Origin-Opener-Policy: same-origin-allow-popups
+Expires: Wed, 17 Aug 2005 00:00:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+Pragma: no-cache
+X-Content-Type-Options: nosniff
+X-Xss-Protection: 1; mode=block
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Permissions-Policy: geolocation=*, vibrate=(self), gyroscope =(none); magnetometer =(none); microphone =(none);  usb =(none) payment=(none), sync-xhr=(self 'scbcameroun.net')
+Last-Modified: Wed, 29 Apr 2026 05:03:31 GMT
+Vary: Accept-Encoding,User-Agent
+Content-Encoding: gzip
+Content-Security-Policy: base-uri 'self'; font-src *;img-src * data:;
+Content-Type: text/html; charset=utf-8

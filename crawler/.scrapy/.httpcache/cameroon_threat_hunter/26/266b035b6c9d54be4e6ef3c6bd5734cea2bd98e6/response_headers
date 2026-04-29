@@ -1,0 +1,24 @@
+Content-Length: 0
+Location: https://api.whatsapp.com/send/?text=Mini+Festival+International+Afro+%26%23038%3B+Diversit%C3%A9s+de+Cornwall+SDG+-+https%3A%2F%2Ftrocradio.com%2Fmini-festival-international-afro-diversites-de-cornwall-sdg%2F&type=custom_url&app_absent=0
+Reporting-Endpoints: coop_report="https://www.facebook.com/browser_reporting/coop/?minimize=0", coep_report="https://www.facebook.com/browser_reporting/coep/?minimize=0", permissions_policy="https://www.facebook.com/ajax/browser_error_reports/"
+Report-To: {"max_age":2592000,"endpoints":[{"url":"https:\/\/www.facebook.com\/browser_reporting\/coop\/?minimize=0"}],"group":"coop_report","include_subdomains":true}, {"max_age":86400,"endpoints":[{"url":"https:\/\/www.facebook.com\/browser_reporting\/coep\/?minimize=0"}],"group":"coep_report"}, {"max_age":21600,"endpoints":[{"url":"https:\/\/www.facebook.com\/ajax\/browser_error_reports\/"}],"group":"permissions_policy"}
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'self' blob: *.whatsapp.net *.whatsapp.com *.fbcdn.net *.facebook.com *.facebook.net;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-LdDBcIp8' 'self' blob: *.fbcdn.net;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' blob: *.fbcdn.net *.facebook.net;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net 'self' data: blob:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net static.xx.fbcdn.net 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' blob: whatsapp:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-LdDBcIp8' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;
+Document-Policy: force-load-at-top
+Document-Policy: include-js-call-stacks-in-crash-reports
+Permissions-Policy: accelerometer=(), attribution-reporting=(), autoplay=(), bluetooth=(), camera=(), ch-device-memory=(), ch-downlink=(), ch-dpr=(), ch-ect=(), ch-rtt=(), ch-save-data=(), ch-ua-arch=(), ch-ua-bitness=(), ch-viewport-height=(), ch-viewport-width=(), ch-width=(), clipboard-read=(), clipboard-write=(), compute-pressure=(), display-capture=(), encrypted-media=(), fullscreen=(self), gamepad=(), geolocation=(), gyroscope=(), hid=(), idle-detection=(), interest-cohort=(), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), otp-credentials=(), payment=(), picture-in-picture=(), private-state-token-issuance=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), shared-storage=(), shared-storage-select-url=(), private-state-token-redemption=(), usb=(), unload=(self), window-management=(), xr-spatial-tracking=();report-to="permissions_policy"
+Cross-Origin-Resource-Policy: cross-origin
+Cross-Origin-Embedder-Policy-Report-Only: require-corp;report-to="coep_report"
+Cross-Origin-Opener-Policy: unsafe-none
+Pragma: no-cache
+Cache-Control: private, no-cache, no-store, must-revalidate
+Expires: Sat, 01 Jan 2000 00:00:00 GMT
+X-Content-Type-Options: nosniff
+X-Xss-Protection: 0
+Origin-Agent-Cluster: ?1
+Strict-Transport-Security: max-age=31536000; preload; includeSubDomains
+Content-Type: text/html; charset="utf-8"
+X-Fb-Debug: XA11cNMjjfdeqJUt7Scmn76jt7Lurc0KK0uR8QM63ZKuNkzScoZ/1cYEYw/J7+aapO7k3RDPT3QZSnoNdskHog==
+Date: Wed, 29 Apr 2026 05:17:59 GMT
+X-Fb-Connection-Quality: MODERATE; q=0.3, rtt=185, rtx=0, c=22, mss=1188, tbw=98936, tp=-1, tpl=-1, uplat=23, ullat=0
+Alt-Svc: h3=":443"; ma=86400

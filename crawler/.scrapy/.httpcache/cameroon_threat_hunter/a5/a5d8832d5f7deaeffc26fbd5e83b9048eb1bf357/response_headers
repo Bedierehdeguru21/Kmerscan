@@ -1,0 +1,20 @@
+Server: nginx
+Date: Wed, 29 Apr 2026 05:18:34 GMT
+Content-Type: text/html; charset=utf-8
+Vary: Accept-Encoding
+Vary: Accept-Encoding
+Vary: x-ua-device, Accept-Language
+X-Rid: 6d15d10b5c595561b5d5ae87b70df63e
+Content-Security-Policy: script-src 'self' 'unsafe-eval' 'unsafe-inline' https://www.recaptcha.net https://c0.pubmine.com https://s.pubmine.com https://criteo.com https://*.criteo.com https://criteo.net https://*.criteo.net https://*.vexowi.com https://vexowi.com https://c.amazon-adsystem.com https://*.3lift.com https://3lift.com https://z.moatads.com https://*.moatads.com https://*.smartadserver.com https://app.link https://*.sascdn.com https://securepubads.g.doubleclick.net https://*.googlesyndication.com https://www.googletagservices.com/ https://cdn.parsely.com https://a.teads.tv/analytics/tag.js https://assets.tumblr.com https://ads.pubmatic.com https://cdn.jsdelivr.net https://*.privacymanager.io https://*.rlcdn.com https://edge.atmtd.com https://scripts.atmtd.com https://cdn.id5-sync.com https://dn0qt3r0xannq.cloudfront.net https://*.aditude.io https://static.kueezrtb.com https://cdn.ampproject.org https://blackbox-api.wp.com https://assets.tumblr.com/pop/ 'nonce-NGVmYTJiZTE2NDcxYjg4ZWVkZjkwZTBmZjdiNDY5ZTA='; report-uri /svc/cspreports; object-src 'none'; worker-src blob: 'self'; base-uri 'self'
+X-Content-Type-Options: nosniff
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: deny
+Cache-Control: public, max-age=0, s-maxage=60, must-revalidate
+Etag: W/"98332-JP9zSfi3FVyn64Y7i7PMVuEixG4"
+X-Response-Time: 58ms
+Content-Encoding: gzip
+Alt-Svc: h3=":443"; ma=86400
+X-Nc: MISS jnb 1
+Server-Timing: a8c-cdn, dc;desc=jnb, cache;desc=MISS;dur=313.0
+Strict-Transport-Security: max-age=31536000; preload
+X-Tumblr-Country: CM

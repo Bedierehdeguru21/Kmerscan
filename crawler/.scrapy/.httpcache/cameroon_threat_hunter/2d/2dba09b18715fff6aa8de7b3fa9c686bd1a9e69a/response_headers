@@ -1,0 +1,10 @@
+Content-Length: 162
+Server: nginx
+Date: Wed, 29 Apr 2026 05:17:55 GMT
+Content-Type: text/html
+Location: https://www.tumblr.com/share/link?url=https://trocradio.com/nadine-williams-vous-invite-a-une-exposition-31-janvier-2026-au-musee-du-manitoba/&name=Nadine%20Williams%20vous%20invite%20%C3%A0%20une%20exposition%2031%20janvier%202026%20au%20Mus%C3%A9e%20du%20Manitoba.
+Alt-Svc: h3=":443"; ma=86400
+X-Nc: BYPASS jnb 2
+Server-Timing: a8c-cdn, dc;desc=jnb, cache;desc=BYPASS;dur=741.0
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Tumblr-Country: CM

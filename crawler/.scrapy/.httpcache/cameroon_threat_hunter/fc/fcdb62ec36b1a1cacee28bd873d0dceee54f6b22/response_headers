@@ -1,0 +1,17 @@
+Date: Wed, 29 Apr 2026 05:11:51 GMT
+Content-Type: text/html; charset=iso-8859-1
+Server: cloudflare
+Location: https://www.shorturl.at/robots.txt
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Expires: Thu, 30 Apr 2026 05:11:51 GMT
+Cache-Control: max-age=86400
+X-Xss-Protection: 1; mode=block
+X-Nginx-Upstream-Cache-Status: MISS
+X-Server-Powered-By: Engintron
+Cf-Cache-Status: MISS
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=byh7sLo4Iwdv6zlUQ9vFk%2FOdN2v%2BBX5vuBKMqubaniHLJhJmCB6zVpLlKAonzMleXACnldfI9%2FfBsH9HPnY0JojEusg9niNxc3qmF9BOifKR5UO8z2UKtMpdeO7b"}]}
+Cf-Ray: 9f3bceed48de4920-LOS

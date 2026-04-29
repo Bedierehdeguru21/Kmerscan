@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/pages/blocked.html?url=BLOCKED&category=malware"
+      }
+    },
+    "condition": {
+      "urlFilter": "mtn-cameroon-bonus.top",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/pages/blocked.html?url=BLOCKED&category=fake_recruitment"
+      }
+    },
+    "condition": {
+      "urlFilter": "concours-enam-2024.top",
+      "resourceTypes": ["main_frame"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/pages/blocked.html?url=BLOCKED&category=fake_promo"
+      }
+    },
+    "condition": {
+      "urlFilter": "orange-cameroun-offre.xyz",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]

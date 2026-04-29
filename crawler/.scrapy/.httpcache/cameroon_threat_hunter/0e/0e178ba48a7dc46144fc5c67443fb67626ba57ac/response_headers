@@ -1,0 +1,16 @@
+Content-Length: 1183
+Mime-Version: 1.0
+Content-Type: text/html
+Cache-Control: no-cache, no-store, must-revalidate
+Cache-Control: max-age=0, no-cache, no-store
+Expires: 0
+Expires: Wed, 29 Apr 2026 05:39:32 GMT
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Pragma: no-cache
+Date: Wed, 29 Apr 2026 05:39:32 GMT
+Server-Timing: cdn-cache; desc=HIT
+Server-Timing: edge; dur=1
+Server-Timing: ak_p; desc="1777441172585_389302284_2530353056_6_6488_121_0_-";dur=1
+Alt-Svc: h3=":443"; ma=93600
+Set-Cookie: sec_cpt=813D7981F9857407273E32D377E31F8B~1~YAAQDEg0F1dzoJOdAQAAcuy/1w8GvPzzMQi8kv/Fzla9bG+DrMUCR7dpKqLelpsHOyS4hHyfn+QSinvd04abIensMJkepqwLXliSdSfbHmV6JZNLakWDH89AMoHkYQaHFdzVbwpTFrKBXO0l55KwWQ91rp9xI+D9KE/YMBlRKBvUyJhh5+E64/NL0d1z8Eb0bYWRBwtVnBZB5mQ7H3KlDa6n+fBo6T6iF0zico7rYufifK6p6O79pq64Fbq+Ktwnw2Y0o+pyqDUDVGtC2LrdWEFlgap8FrQPnsRbFuMR0+Dr4IAuJ6tVhjPw8d8Sd/o02kRARqa4KJoKm2OlYeo0cPydRCzJru6v3mu54CT/TdEOJvGeAR1FyAOKZImcie/M5sYJEW2wQx3yF67EMVrbjNLha4mUGrkUs3/5oVtd+L4zifmvEfuv2O5NGyMvTS7ZRs7vq+AuPKNYdFkWGpgqgMiQnD1VPF4+Ew4vWESAC4cw2+el636rISr96lJYmOl4WoeGtFRnySWCzckTfBy8n1iiPBavEBiUZ9U0nO6g4NScXuqQj08DmEfCjxeG1+i2q7sLuvddJnfy0tbO6dNH+wNQrYkAuPgOqM2zFXvMaEmUFIUaFjTa1OJzD1uybEilVI0ywm8Zg+4w6pUTsJ0Fv9SL+5Qh/W6FlrY8VQWORC1P; Domain=.camerounweb.com; Path=/; Expires=Wed, 29 Apr 2026 07:39:32 GMT; Max-Age=7200

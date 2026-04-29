@@ -1,0 +1,22 @@
+Date: Wed, 29 Apr 2026 05:39:45 GMT
+Content-Type: text/vcard; charset=utf-8
+Server: cloudflare
+Vary: Accept-Encoding
+Cache-Control: must-revalidate, no-cache, no-store, private
+Content-Disposition: attachment; filename="vcard-237-actu-montreal-49d7162d.vcf"
+X-Content-Type-Options: nosniff
+X-Content-Type-Options: nosniff
+Pragma: no-cache
+Expires: 0
+Set-Cookie: XSRF-TOKEN=eyJpdiI6IkRqZzZKTDU0ajRNd0l3OU1YSFQ1T0E9PSIsInZhbHVlIjoiYXRPT1RYUnNtT0l5cXMvUUNQRmFlb21FR1lSeFk5RFBDTTR3NUx0L2RPYzlPcVNKbU53QmRmN1YxS1p2bWxsb1hLcDRmZ1J2cnkvZ0VXZTVpZWsyTkE2MnUzSWxzdno0L2RtNEVXcTN1Qm1QMDN4c2piU2FOcnMrSm9Oai9QaUEiLCJtYWMiOiI5ZDVhNGIxMDU5OGE0MTkzYTBhNTg2NGE2ODY3NjgwZDJmMThlMWExNGY1ZjJmMDM1Y2E4Y2RkYWQxMGJlOWQzIiwidGFnIjoiIn0%3D; expires=Sat, 02 May 2026 05:39:45 GMT; Max-Age=259200; path=/; secure; samesite=lax
+Set-Cookie: repotz_app_session=eyJpdiI6InA5MlozK1doUHFMMFJSdndrNzRrMWc9PSIsInZhbHVlIjoidk10d3dZQVJ2M2diZFBqVFhnRDQxc2gzbzFRQ0V0ZXg2WnVycFVoNEd3Zkxna0xrU0VYOU1kbE5LREJMUDFkRlVhS29OaUt6c2toS0xZZVhsenM1REp3dFNUNW1CREYrUjE2VkppTTNOQWpVMHhtampKWFJ4WFFvdzBraVZ4eXgiLCJtYWMiOiI3MWYyODg1MjM4NjRkNGNiOGRiMDAzNDAwZjNkNDlkYzUyMmFiMzg2ZmQzMjIzMDY3MThkMTA2YzQ5NzU0ODEzIiwidGFnIjoiIn0%3D; expires=Sat, 02 May 2026 05:39:45 GMT; Max-Age=259200; path=/; secure; httponly; samesite=lax
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+Content-Encoding: gzip
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Cf-Cache-Status: DYNAMIC
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=240,cfOrigin;dur=422
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9rsXAKBy5dNOr1Ya12lJlwt9pRGQtLAhsVrSZo8xPEAmj9473O%2Fpn%2F9XKxcxNN9dLLR6f4lwQshf8zgu4aZwWwo8ABUPhvSJUpaCMFbFj1JJfCgvs9v8iyZ%2BAnFt"}]}
+Cf-Ray: 9f3bf7cc7fc9392a-LOS
+Alt-Svc: h3=":443"; ma=86400

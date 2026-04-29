@@ -1,0 +1,25 @@
+Content-Type: text/html;charset=UTF-8
+Date: Wed, 29 Apr 2026 05:03:41 GMT
+Vary: Content-Type,Accept-Encoding,User-Agent
+X-Frame-Options: SAMEORIGIN
+Server: Server
+X-Amz-Rid: 8Z9JYCWAR8CM70CWN9DJ
+Set-Cookie: skin=noskin; path=/; domain=.amazon.com
+X-Ua-Compatible: IE=edge
+Content-Language: en-US
+Cache-Control: no-cache
+Content-Security-Policy-Report-Only: default-src 'self' blob: https: data: mediastream: 'unsafe-eval' 'unsafe-inline';report-uri https://metrics.media-amazon.com/
+Accept-Ch: ect,rtt,downlink,device-memory,sec-ch-device-memory,viewport-width,sec-ch-viewport-width,dpr,sec-ch-dpr,sec-ch-ua-full-version-list,viewport-height,sec-ch-viewport-height,sec-ch-ua-platform,sec-ch-ua-platform-version
+Expires: -1
+Content-Encoding: gzip
+Pragma: no-cache
+X-Content-Type-Options: nosniff
+Content-Security-Policy: upgrade-insecure-requests;report-uri https://metrics.media-amazon.com/
+Accept-Ch-Lifetime: 86400
+X-Xss-Protection: 1;
+Strict-Transport-Security: max-age=47474747; includeSubDomains; preload
+X-Cache: Miss from cloudfront
+Via: 1.1 6b1d3e5e61470abdbb3e83b7e22216b8.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CPT51-P1
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: OJN6Xi8v_7SD5L_8Z10D7ewE-rMDHqjTHpdVZWrDR5rMNEcO4mH5UQ==

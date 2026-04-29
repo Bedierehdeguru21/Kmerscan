@@ -1,0 +1,21 @@
+Date: Wed, 29 Apr 2026 05:04:09 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Encoding: gzip
+Cf-Ray: 9f3bc3aafcfc7a78-LOS
+Cf-Cache-Status: DYNAMIC
+Link: <https://xyws.nl/wp-json/>; rel="https://api.w.org/"
+Vary: Accept-Encoding
+Ki-Cf-Cache-Status: BYPASS
+X-Content-Type-Options: nosniff
+X-Edge-Location-Klb: 1
+Ki-Cache-Type: None
+Ki-Edge: v=27.1.0;mv=99.9.9
+Ki-Origin: g1p
+Permissions-Policy: private-state-token-redemption=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com"), private-state-token-issuance=(self "https://www.google.com" "https://www.gstatic.com" "https://recaptcha.net" "https://challenges.cloudflare.com" "https://hcaptcha.com")
+X-Kinsta-Cache: HIT
+X-Robots-Tag: noindex, follow
+Set-Cookie: __cf_bm=L3ppHqse0i9uL1hWTp15q7su1T645GzuiZtf2VEkM0U-1777439049-1.0.1.1-jruZ4iN6TAO_sIqmR3tosJjVpKLkOSuYoBBvkk0c_h577v_srBaIUC96AsOntAgWECFF1NI.mAC4ge9JIHZRoB2jFODu4Rdm9DLxal.QZQE; path=/; expires=Wed, 29-Apr-26 05:34:09 GMT; domain=.xyws.nl; HttpOnly; Secure; SameSite=None
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=delh0%2FAETv3PiIKpTHP%2Fau0pVhKo8vgrzhsV6Q8YMwClPiCPMSQ2fipwhy43FejZJCMYCC4acLz%2BPUJRoCGNK7UYcscdkt9DO%2FLSyifE1wWWbN9Mge1loLI%3D"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+Server: cloudflare
+Alt-Svc: h3=":443"; ma=86400

@@ -1,0 +1,20 @@
+Date: Wed, 29 Apr 2026 05:04:16 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Encoding: gzip
+Cf-Ray: 9f3bc3d4ee93b1c6-LOS
+Cf-Cache-Status: DYNAMIC
+Link: <https://qmra.eu/wp-json/>; rel="https://api.w.org/"
+Vary: Accept-Encoding
+Ki-Cf-Cache-Status: BYPASS
+X-Content-Type-Options: nosniff
+X-Edge-Location-Klb: 1
+Ki-Cache-Type: None
+Ki-Edge: v=27.1.0;mv=99.9.9
+Ki-Origin: g1p
+X-Kinsta-Cache: HIT
+X-Robots-Tag: noindex, follow
+Set-Cookie: __cf_bm=y43pOgqhBwYIn6DsDYEBIqfYO2p02xW88q49V_N72dk-1777439056-1.0.1.1-S3fgYmv5_6IagVp9pEkrsT93us9x_LyxSJl9yamlM_OKyELPdq0z2_uaiSyCcLTC7fTEHRsQonEoFoYwXwpKlRwRWYMYP8WkL1IlJl.K3kw; path=/; expires=Wed, 29-Apr-26 05:34:16 GMT; domain=.qmra.eu; HttpOnly; Secure; SameSite=None
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=q3HKWv%2FkMagBsgVy2IpW%2B%2B7SjADw%2BKuPY3HcnMMazbbpmrMA%2F1zzyQoPSTOusicSAy6wu1lJ54imdwIprILiYtP9eVPtAGywOHHdjdpbe4ecIYYchbcFgXE%3D"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+Server: cloudflare
+Alt-Svc: h3=":443"; ma=86400

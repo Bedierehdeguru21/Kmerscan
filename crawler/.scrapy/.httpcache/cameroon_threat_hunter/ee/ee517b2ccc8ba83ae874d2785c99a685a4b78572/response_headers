@@ -1,0 +1,15 @@
+Date: Wed, 29 Apr 2026 05:11:55 GMT
+Content-Type: text/plain
+Server: cloudflare
+Last-Modified: Tue, 18 Mar 2025 08:45:39 GMT
+Vary: Accept-Encoding
+Etag: W/"67d932b3-49"
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=0;
+Content-Encoding: gzip
+Cache-Control: max-age=14400
+Cf-Cache-Status: MISS
+Accept-Ch: Sec-CH-UA, Sec-CH-UA-Mobile, Sec-CH-UA-Platform, Sec-CH-UA-Model
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=X9xTI54UHTs97g44eODpI1Hx4kKl8Me8%2F92JMyQ4eR6NMKxinLMGqt37V4PdXRB95LV9HOEKRGMePuPXB2MpxgUn%2BYIQ6ZvgC%2BamchdmepEFSy2dOOMMLGjfR5NWjrj9"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Cf-Ray: 9f3bcf086e1d7a78-LOS

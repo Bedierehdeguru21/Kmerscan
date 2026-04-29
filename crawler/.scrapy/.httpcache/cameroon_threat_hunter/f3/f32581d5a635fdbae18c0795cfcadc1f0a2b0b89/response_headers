@@ -1,0 +1,20 @@
+Date: Wed, 29 Apr 2026 05:04:37 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://kva.nl/leden/kva-affiliate-leden/
+Cf-Ray: 9f3bc4566d394920-LOS
+Cf-Cache-Status: DYNAMIC
+Cache-Control: max-age=3600
+Expires: Wed, 29 Apr 2026 06:04:37 GMT
+Ki-Cf-Cache-Status: BYPASS
+X-Content-Type-Options: nosniff
+X-Edge-Location-Klb: 1
+Ki-Cache-Type: None
+Ki-Edge: v=27.1.0;mv=99.9.9
+Ki-Origin: g1p
+X-Kinsta-Cache: MISS
+X-Redirect-By: redirection
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=Rs2IlRFipnGCxcG%2FeYSfTYrrG0sf0Qsz8v9HjpyfhFbmL4gBC%2BY5e%2BQdp9YvW%2Fq2NT1EWMMx84QkvLaH8K0JkhFgI1aZ2%2F2R2n1vTQEYOc%2F43xks0m9aGg%3D%3D"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+Vary: Accept-Encoding
+Alt-Svc: h3=":443"; ma=86400

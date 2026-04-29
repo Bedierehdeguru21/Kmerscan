@@ -1,0 +1,18 @@
+Date: Wed, 29 Apr 2026 05:03:52 GMT
+Content-Type: text/html; charset=UTF-8
+Link: <https://www.parieurafricain.com/wp-json/>; rel="https://api.w.org/", <https://www.parieurafricain.com/wp-json/wp/v2/tags/85>; rel="alternate"; title="JSON"; type="application/json"
+X-Litespeed-Cache-Control: public,max-age=604800
+X-Litespeed-Tag: 5d1_PGSRP,5d1_tag,5d1_URL.311c3e2617d3e6d05ce470cd64b067be,5d1_T.85,5d1_
+Vary: Accept-Encoding
+X-Litespeed-Cache: miss
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=gyoEisfylEcNLL%2BN6Ekl8uMpIhssP4ltRSPvdkWMHUFq5KSxl7HeFzBTD%2FocY2HOZ6H8vl5CsgxiZC4032qD7Nh4obY8w4u6nYDYzic6VYgJ5MRLNtbycyAfs%2Bbgd%2BeX1j35K0xKS51lnA%3D%3D"}]}
+Server: cloudflare
+X-Turbo-Charged-By: LiteSpeed
+X-Tuned-By: N0C
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=1,cfOrigin;dur=848
+Content-Encoding: gzip
+Cf-Ray: 9f3bc33afdedb14b-LOS
+Alt-Svc: h3=":443"; ma=86400

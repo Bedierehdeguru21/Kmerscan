@@ -1,0 +1,10 @@
+Content-Length: 162
+Server: nginx
+Date: Wed, 29 Apr 2026 05:17:56 GMT
+Content-Type: text/html
+Location: https://www.tumblr.com/share/link?url=https://trocradio.com/mini-festival-international-afro-diversites-de-cornwall-sdg/&name=Mini%20Festival%20International%20Afro%20&%20Diversit%C3%A9s%20de%20Cornwall%20SDG
+Alt-Svc: h3=":443"; ma=86400
+X-Nc: BYPASS jnb 2
+Server-Timing: a8c-cdn, dc;desc=jnb, cache;desc=BYPASS;dur=761.0
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Tumblr-Country: CM

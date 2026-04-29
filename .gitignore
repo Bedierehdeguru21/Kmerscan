@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+.env
+.api.pid
+crawler/.httpcache/
+crawler/output/
+ai_service/models/*.joblib
+docker/pgdata/
+logs/
+.pytest_cache/

@@ -1,0 +1,28 @@
+Content-Length: 1208
+Content-Encoding: gzip
+X-Origin-Name: 1xU9LhsoKpWznqjuCKPyk4--F_iccp
+Accept-Ranges: bytes
+X-Xss-Protection: 1
+X-Content-Type-Options: nosniff
+Last-Modified: Mon, 21 Jul 2025 12:26:05 GMT
+Content-Security-Policy: frame-ancestors 'none';
+X-Amz-Id-2: 4J+gPU5zKLKFoPKGV5tmCe/3Auv49u3xNR05g3x2JHI85dxGzmfp4pqK0zJ3tdqrd6q/KHMcNzs=
+Tmps-Correlation-Id: a77d4b9e-7d4b-494c-a135-fcf5a4d5cadb
+Via: 1.1 varnish, 1.1 varnish, 1.1 varnish
+Content-Type: text/plain; charset=UTF-8
+Age: 0
+X-Fastly: ICCP-GLOBAL-PROD
+X-Amz-Server-Side-Encryption: AES256
+Server: AmazonS3
+Etag: "6a05e6fce761a84919ce72571ae3674f"
+Cache-Control: immutable
+X-Amz-Request-Id: Y00ZQ65TRQJYJVNH
+Strict-Transport-Security: max-age=31536000
+X-Frame-Options: Deny
+Date: Wed, 29 Apr 2026 05:10:25 GMT
+X-Served-By: cache-lhr-egwu1540041-LHR, cache-lhr-egwu1540041-LHR
+X-Cache: MISS, MISS, MISS, MISS
+X-Cache-Hits: 0, 0, 0, 0
+Vary: Accept-Encoding
+Set-Cookie: SID=LAuo9ws1546_IWQ3UoQP3VFqrg0LLzmwJ8QIR_YkfTzvKxUC_gVbAGaytG1mrrVGVcn6sB7KOV26lBVJ; Domain=.ticketmaster.be; Path=/; Secure; HttpOnly; SameSite=None
+Set-Cookie: BID=0qYFBZKeAuxuamt2hb5-G9rJIHEDSdVNgNXMWsdqNQZNMvTXFxHSm9rFW7CinniIcvfFZkK1q_KYLYXo; Domain=.ticketmaster.be; Max-Age=31536000; Expires=Thu, 29 Apr 2027 05:10:25 GMT; Path=/; Secure; HttpOnly; SameSite=None;

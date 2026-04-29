@@ -1,0 +1,31 @@
+Content-Type: text/html; charset=utf-8
+X-Content-Type-Options: nosniff
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Wed, 29 Apr 2026 05:39:57 GMT
+P3P: CP="This is not a P3P policy! See http://support.google.com/accounts/answer/151657?hl=fr for more info."
+X-Frame-Options: SAMEORIGIN
+Strict-Transport-Security: max-age=31536000
+Report-To: {"group":"youtube_main","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube_main"}]}
+Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+Cross-Origin-Opener-Policy: same-origin-allow-popups; report-to="youtube_main"
+Content-Security-Policy: base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-0HtlHSPqabarh6VJ6fgnUA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict
+Content-Security-Policy: require-trusted-types-for 'script'
+Accept-Ch: Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+Vary: Sec-CH-Viewport-Width, Sec-CH-DPR, Device-Memory
+Origin-Trial: AmhMBR6zCLzDDxpW+HfpP67BqwIknWnyMOXOQGfzYswFmJe+fgaI6XZgAzcxOrzNtP7hEDsOo1jdjFnVr2IdxQ4AAAB4eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJXZWJWaWV3WFJlcXVlc3RlZFdpdGhEZXByZWNhdGlvbiIsImV4cGlyeSI6MTc1ODA2NzE5OSwiaXNTdWJkb21haW4iOnRydWV9
+Origin-Trial: AiDEBptUfVeO93q48VdVMe/ubupazdAl8AaHP+NBzdnW8quUcHdzJUyGSfrmtpKJu7EOvwRp9ug2rEo3XU+WMAMAAAB2eyJvcmlnaW4iOiJodHRwczovL3lvdXR1YmUuY29tOjQ0MyIsImZlYXR1cmUiOiJEZXZpY2VCb3VuZFNlc3Npb25DcmVkZW50aWFsczIiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlfQ==
+Reporting-Endpoints: crash-reporting="/web-reports?context=eJwNzX9o1HUcx3G_e-Jad2133_t8P5_36CRlDaPG2XU1pXJIy0YYp4NQZCtWm6uM687m3XUrySgVyxxNHDX7gYLmym20_IFzrUxoi1InWrFGJlkhszklmp2srM8fjz_e8H69Xr4rM8sfTjopX8p57LYW56GRtc6bNWnn6odpp2cg7cS_zzgTc7JOfVnWSZzLOR8EVxbkbl5ZMFDnI3fZR32FnzNL_Ews9XNor5-BT_2cveCnMnMT47XFDHYW09VfQu1wCe3W5L8lzK8KkG0O4M8G2PF6gLveDiDfBNh8PsBgeZD74kFOvxvkp7-DtFW6vLfc5WyDS_xpl3XrXDZY1W0uX3zsEu51qTvnMmvc5XzeZawmxH9LQsTrQ1xIhXiwM0TVyRALT4e48QZFPKzYN1sRqVTklyl8KcXGFsXvryjqOhQv7lXQrRjcr6gZVVy_rNj-p-KfacUWz6NWPIoXeDSmPVZ0erxsfW717vQ4tdujtdtjYtgjedyj_5THvlGP58Y8cnmP92doFhvNraWakbCmdbZm7VxN7A7NUIVmV1RT_ahm6lnNwrTmo02avjc0Tof9-1Zz4oSm_0drTNM-qdEzDLtmGo64hvuVYbM2rAob7p1l2FJhmL7T8PgjhqKlhreaDMcThtwawybrWMbwUqshsd7Q9aqhaoOhut3wfJehx9raa7jyieGZg4btw4buMcOiXw3144YHLhm2TRnC1wwDBcJf1tUi4aIRJucIt5QJR28XVsSEw4uEA9XCH9bJxcK1hDA3KUhW2LleKHxN0BuFXuvMVqF8mzC1x959whMHbNdBoeOQkD8svHNEuPszoemokPxS-PmY8NWQzX0tZEeEyHc2-4OgfhHaLwq_XRLa8nZ72u5cF_oKS1lWWkrIV9Szf2ikMDjat7ws0prKpDONzfNeaG6MPNWSSqYjzclVkaaW1enVTU8mGmLR2PzoPbEF86LRhjXR_wErA-5Z"
+Document-Policy: include-js-call-stacks-in-crash-reports
+Content-Encoding: gzip
+Server: ESF
+X-Xss-Protection: 0
+Set-Cookie: __Secure-YNID=18.YT=PBYcOQ5Oad7NyAaxWmcgvAHrnm7GIBdVkLbIaCLpPDmHgO5a_Da7UUbvoiOJ61E15FjGc7yvfI_9OHpStVyGItJs6DrCQ9aJid9eN99FcKGwP1gnuZvhaMmGL6OB2kApf26u-f24i2GKSYV_vSu_6BLQ6j4XPZrPJAdFM7s-jKsZ01GwKBuDgRvAVtDhMP2tGFDn5gDF4a4-wqgo2cyXjTEt8ASMGdotS5Z3LZ5d6mV6i6zbbVYJD6w-C0Fs48aG53abWSr8EzzWMRGEZFHsgAw9xF7ynHMnpGSSEJIvyambMGn2MB1lPBzQUyIfcgH4WfAgJcFq-XXw2xJfwGO69Q; expires=Mon, 26-Oct-2026 05:39:56 GMT; path=/; domain=.youtube.com; Secure; HttpOnly; SameSite=none
+Set-Cookie: GPS=1; Domain=.youtube.com; Expires=Wed, 29-Apr-2026 06:09:57 GMT; Path=/; Secure; HttpOnly
+Set-Cookie: YSC=XYw2PuPg4Xo; Domain=.youtube.com; Path=/; Secure; HttpOnly; SameSite=none
+Set-Cookie: __Secure-ROLLOUT_TOKEN=COnkpqi8mbzYuwEQidKduaySlAMYidKduaySlAM%3D; Domain=youtube.com; Expires=Mon, 26-Oct-2026 05:39:57 GMT; Path=/; Secure; HttpOnly; SameSite=none; Partitioned
+Set-Cookie: __Secure-YEC=; Domain=.youtube.com; Expires=Thu, 03-Aug-2023 05:39:57 GMT; Path=/; Secure; HttpOnly; SameSite=lax
+Set-Cookie: VISITOR_INFO1_LIVE=01xgcH4M2WU; Domain=.youtube.com; Expires=Mon, 26-Oct-2026 05:39:57 GMT; Path=/; Secure; HttpOnly; SameSite=none
+Set-Cookie: VISITOR_PRIVACY_METADATA=CgJDTRIEGgAgFg%3D%3D; Domain=.youtube.com; Expires=Mon, 26-Oct-2026 05:39:57 GMT; Path=/; Secure; HttpOnly; SameSite=none
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000

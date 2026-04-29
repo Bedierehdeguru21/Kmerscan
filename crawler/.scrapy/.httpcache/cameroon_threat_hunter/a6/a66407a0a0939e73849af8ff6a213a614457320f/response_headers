@@ -1,0 +1,11 @@
+Content-Length: 110
+X-Powered-By: PHP/8.2.30
+Link: <https://studio.de.com/wp-json/>; rel="https://api.w.org/"
+Content-Type: text/plain; charset=utf-8
+Cache-Control: public, max-age=0
+Expires: Wed, 29 Apr 2026 05:03:32 GMT
+Content-Encoding: gzip
+Vary: Accept-Encoding
+Date: Wed, 29 Apr 2026 05:03:32 GMT
+Server: LiteSpeed
+Alt-Svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46"

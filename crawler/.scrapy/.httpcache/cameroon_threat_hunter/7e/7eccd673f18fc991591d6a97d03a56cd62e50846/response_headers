@@ -1,0 +1,34 @@
+Date: Wed, 29 Apr 2026 05:10:22 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Encoding: gzip
+Set-Cookie: localization=CM; path=/; expires=Thu, 29 Apr 2027 05:10:22 GMT; SameSite=Lax
+Set-Cookie: cart_currency=XAF; path=/; expires=Wed, 13 May 2026 05:10:22 GMT; SameSite=Lax
+Set-Cookie: _shopify_y=e1398567-c885-4bc4-b542-72e92c856472; domain=andaal.shop; path=/; expires=Thu, 29 Apr 2027 11:10:22 GMT; SameSite=Lax
+Set-Cookie: _shopify_s=50cd5990-2cac-4c2e-8b4d-a934689ae8cb; domain=andaal.shop; path=/; expires=Wed, 29 Apr 2026 05:40:22 GMT; SameSite=Lax
+Set-Cookie: _shopify_essential=:AZ3XpTjiAAEADRAyZLQBdeVDNnSCVdeSjhBGRYZdfaSbg9ttYI9MXtAmwBQRSoQG68EXGxtjzNc2rJnM3yal-MoKu0Blx58NPx-r86rZN3btLqOtjWxFcLRF5EmSneUbS9TpSIMYyEChfju6UjKTCU3vWZ8Nel3G8rEzIXNSre_yRzzj1GJjvKDSmG-bkZnRW2-zuMLYKyyaFvjWB52vPAKLvjzlJIuBYevA1RsN_okr0V61wRoogQ4qApZ6hK1rm3jn_Lw_2oZ1K9wMxKVYfRXFYlkSoUn8QvPDCO9oPlDaJyA-6u2V1fiMfHw8bwqKFRA7KycIM94QWcc7VdZ_dQ:; Max-Age=31536000; Path=/; HttpOnly; Secure; Priority=High; SameSite=Lax
+Set-Cookie: _shopify_analytics=:AZ3XpTkWAAEAVAGLbVuves7FXmmIugRZedrskP9mSW63ZW86MCNLX52rarcd3ZeVkM49mns1F3iBY47U-nM8C4efsQX-TGPGrGNr_CYLnBlyGhYlAiw6:; Max-Age=31536000; Path=/; HttpOnly; Secure; Priority=High; SameSite=Lax
+Set-Cookie: _shopify_marketing=:AZ3XpTkWAAEAlKMCzM86tJUQyWR7Eqp9FU7cvyIpmn_AIHPHtXSWwh0-I8awa9NG57I674OAY_ShVRbiTHFS0KMAW2w:; Max-Age=31536000; Path=/; HttpOnly; Secure; Priority=High; SameSite=Lax
+Link: <https://cdn.shopify.com>; rel="preconnect", <https://cdn.shopify.com>; rel="preconnect"; crossorigin
+Etag: W/"page_cache:90450493815:RobotsController:19f3b3911ef7584d8e0f6f22256ca8f1"
+Shopify-Complexity-Score: 1500
+X-Frame-Options: DENY
+Content-Security-Policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+Strict-Transport-Security: max-age=7889238
+Vary: Accept
+Vary: accept-encoding
+Alt-Svc: h3=":443"; ma=86400
+Content-Language: en-CM
+Powered-By: Shopify
+Server-Timing: processing;dur=153, db;dur=65, asn;desc="36912", edge;desc="LOS", country;desc="CM", theme;desc="178947293559", pageType;desc="robots", servedBy;desc="cckr", requestID;desc="ab25185a-4c59-4c05-98a2-043ab6c8587a-1777439422", _y;desc="e1398567-c885-4bc4-b542-72e92c856472", _s;desc="50cd5990-2cac-4c2e-8b4d-a934689ae8cb", _cmp;desc="3.AMPS_CMLT_f_f_WH3OluHHRhOgK63abBlZpw", compressionLevel;desc="5", compressionTime;dur=0.195
+Server-Timing: cfRequestDuration;dur=282.000065
+X-Dc: gcp-europe-west1,gcp-europe-west1,gcp-europe-west1
+X-Request-Id: ab25185a-4c59-4c05-98a2-043ab6c8587a-1777439422
+Cf-Cache-Status: DYNAMIC
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=eVA2FImC878vBGkqBNW41kiGhuHIShFgGGxdfGmLxMD90DKBJrOjSdTyb4l4%2FI3bM9xFZUDCdSC%2BJwt0%2F5KmKZHn2BON74LT4kGaVWgKlXtxppMPuBoaMC7uNLXm"}],"group":"cf-nel","max_age":604800}
+Nel: {"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+X-Download-Options: noopen
+Server: cloudflare
+Cf-Ray: 9f3bccc6bd7d4920-LOS

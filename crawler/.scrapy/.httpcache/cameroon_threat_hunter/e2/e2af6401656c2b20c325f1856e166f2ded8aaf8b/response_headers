@@ -1,0 +1,16 @@
+Content-Type: text/plain
+Last-Modified: Thu, 04 Sep 2025 12:04:01 GMT
+Vary: Cookie
+Vary: Accept-Encoding
+Content-Security-Policy: base-uri 'self'; object-src 'none'; script-src 'strict-dynamic' 'unsafe-inline' https: http: 'nonce-V+FVdAB529F1JMfJhuohHXqtBdeVgR' 'unsafe-eval'; frame-ancestors 'self' https://codeassist.google.com https://code-assist-free-tier.corp.google.com; report-uri https://csp.withgoogle.com/csp/devsite/v2
+Strict-Transport-Security: max-age=63072000; includeSubdomains; preload
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+Cache-Control: no-cache, must-revalidate
+Expires: 0
+Pragma: no-cache
+Content-Encoding: gzip
+X-Cloud-Trace-Context: beae4cc8012a840e4a821e55fb187383
+Date: Wed, 29 Apr 2026 05:40:05 GMT
+Server: Google Frontend
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000

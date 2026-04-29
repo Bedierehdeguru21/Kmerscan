@@ -1,0 +1,16 @@
+Date: Wed, 29 Apr 2026 05:39:35 GMT
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Location: https://repotz.com/feedback/49d7162d-3e16-40d3-b611-267d564efabb/platforms
+Set-Cookie: XSRF-TOKEN=eyJpdiI6IjQ1U1dHbW1lbmVNVWlXc1ZmcTBJN0E9PSIsInZhbHVlIjoiTzZhWTFUK0N2ZzdJVWtZYmJXYVBFbDR6ZzNzYlQ4L3R6SUdqQzhNZitseU8zcFV5UEJvRHhsZHU1M3pWMTgvQmJiWDlsZ2Y2bzdSUUZHSnRGRm91bHRSaUkvME5lejEwNlJjbDh6dkdPYndHd0FkeXVhTlRsRitPMGIxd3I0MkEiLCJtYWMiOiJhODFkZGQ5MDcxZjk4ZmMxNzY4MzMyYzNiMjk2MzY3MTA5Yzk2OWI4MmMzMGRiYTQ1NWNhMDlmN2YzMDI3NmY3IiwidGFnIjoiIn0%3D; expires=Sat, 02 May 2026 05:39:35 GMT; Max-Age=259200; path=/; secure; samesite=lax
+Set-Cookie: repotz_app_session=eyJpdiI6IklPWGJFYm81blgyMVJBbjNlM1ZHMWc9PSIsInZhbHVlIjoicE5yTHJIakQ2bUszVzlYWXRhbFVpdlZPSEVyVCtnWlJXYmhweWVpRk4ra3owbzZ5dTkrZnZxQkIrSXVGVTRNVWRDQzMwYUlObThMUGRsT0lKeWcvRC8wNWFManFOYnhjWk9iaSt4TWxDRFJrSWx1Q0NKbnV3QkNuWWpBc09keUgiLCJtYWMiOiJjMWViMzVkMzk4ZWUxOTVhZTJlZDFjOTAxZDhhZWJjMmYzY2IyMWJmN2Q0Mzk3ZDZiMGVkZDY0NjY0NTE4YTA1IiwidGFnIjoiIn0%3D; expires=Sat, 02 May 2026 05:39:35 GMT; Max-Age=259200; path=/; secure; httponly; samesite=lax
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Cf-Cache-Status: DYNAMIC
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=242,cfOrigin;dur=300
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=UvmQhi9%2F6C19EhBGzXxWaRWDywHTpbLfU6OoIxgV6rMCMi9Z0Z%2FDUJmEeagtpHJ6Eqf%2F2oUtR4%2FfcFrX4LUkQ0xxhNy2IWqxRCgtiAdjqLS00WdpZkctMxBmwYC0"}]}
+Cf-Ray: 9f3bf78e29e5392a-LOS
+Alt-Svc: h3=":443"; ma=86400

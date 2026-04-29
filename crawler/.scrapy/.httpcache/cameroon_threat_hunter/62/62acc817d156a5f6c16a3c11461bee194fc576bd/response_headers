@@ -1,0 +1,16 @@
+Server: nginx
+Date: Wed, 29 Apr 2026 05:16:12 GMT
+Content-Type: text/html; charset=utf-8
+X-Rid: 725bdc00056aa1dc9d6d27c71ea695de
+X-Frame-Options: deny
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Referrer-Policy: origin-when-cross-origin
+Content-Security-Policy-Report-Only: script-src 'self' https://assets.tumblr.com https://sb.scorecardresearch.com/beacon.js https://ssl.google-analytics.com/ga.js https://www.google-analytics.com/analytics.js https://fc.yahoo.com/sdarla/php/client.php https://s.yimg.com/rq/darla/ https://www.googletagservices.com/tag/js/gpt.js https://securepubads.g.doubleclick.net/gpt/ https://securepubads.g.doubleclick.net/gampad/ads https://pagead2.googlesyndication.com/pagead/osd.js https://www.google.com/recaptcha/api.js https://*.gemini.yahoo.com https://s.yimg.com/av/gemini/ga/gemini-iframe.js https://s.yimg.com/av/curveball/ 'unsafe-eval' 'nonce-fHaQ0wXuzzcr5bDEuKDE2F7QaUw'; object-src 'none'; worker-src blob:; base-uri 'self'; report-uri https://www.tumblr.com/svc/cspreports;
+Location: /widgets/share/tool?shareSource=legacy&canonicalUrl=&url=https%3A%2F%2Ftrocradio.com%2Flancement-du-ycell-youth-civic-engagement-leadership-lab%2F&posttype=link&title=Lancement+du+YCELL+%E2%80%94+Youth+Civic+Engagement+Leadership+Lab%21&caption=&content=https%3A%2F%2Ftrocradio.com%2Flancement-du-ycell-youth-civic-engagement-leadership-lab%2F
+X-Ua-Compatible: IE=Edge,chrome=1
+Alt-Svc: h3=":443"; ma=86400
+X-Nc: BYPASS jnb 1
+Server-Timing: a8c-cdn, dc;desc=jnb, cache;desc=BYPASS;dur=274.0
+Strict-Transport-Security: max-age=31536000; preload
+X-Tumblr-Country: CM

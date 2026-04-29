@@ -1,0 +1,10 @@
+Date: Wed, 29 Apr 2026 05:08:37 GMT
+Server: Apache
+Cache-Control: no-cache, private
+Cache-Control: max-age=172800
+Content-Encoding: gzip
+Vary: Accept-Encoding,User-Agent
+Set-Cookie: XSRF-TOKEN=eyJpdiI6IlVFQ3lNcHBzUTNPcDkxcEQ2dGNra0E9PSIsInZhbHVlIjoiVGx3b3ZkVjZ0UTdRQklsdWFGb0kzMUpEN2xCSGJmZnJjNmJIeWtwT0NLSDAxa2FTZUl3RHllanNkcldQU1Y5S3JKa2pkUVEzd2FZcDkzRDFsREd2cWdvbHRwK2Zib2YzbEMvdENETFpiU2U2SjZkdFZ0Y2JOT1o3VGMzTWJ0M1QiLCJtYWMiOiIyYjI4YjgwMGNlNDY3NWZjOGZmZDYyNTJiMWE3OGVhYzQ5NTY0MmY5ZDQzMjkxZGNlOTUxYjE2MDk3OTFiMTRhIiwidGFnIjoiIn0%3D; expires=Wed, 29-Apr-2026 07:08:37 GMT; Max-Age=7200; path=/; domain=.camer.be; secure; samesite=lax
+Set-Cookie: camerbe_session=eyJpdiI6IkliWnJpUjRnNlQ2N25OYVBRaEErZkE9PSIsInZhbHVlIjoic0ZZOHh1N0ovTnh5MjlGLzV4M3NNc2VKbHFwc3YrL05JUURsZ3FtUVZqMnVWdEF0R1U1VzhEVkdWNTlVbDMvY1R1enh6K1lqZHBlZUNHQTE0VnQ5MngyZmRMaFM2VXlLRkxRRlIxTU43QXF4ZVRkdHYvYi8rWXFQelNlVDRlMk8iLCJtYWMiOiJiMjgzZDllNTIyY2JjNTg3NDJlZGY1YTAzZGZiNjhjZjVhYWFjZjU1OWU1ZWNhYTAwMGNiZWFhNjMzMGY0ZWRkIiwidGFnIjoiIn0%3D; expires=Wed, 29-Apr-2026 07:08:37 GMT; Max-Age=7200; path=/; domain=.camer.be; secure; httponly; samesite=lax
+Expires: Fri, 01 May 2026 05:08:37 GMT
+Content-Type: text/html; charset=UTF-8

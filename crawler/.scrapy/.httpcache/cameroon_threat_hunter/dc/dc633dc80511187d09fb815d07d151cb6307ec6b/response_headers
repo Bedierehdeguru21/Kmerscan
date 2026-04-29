@@ -1,0 +1,13 @@
+Content-Length: 23350
+X-Powered-By: PHP/7.4.33
+Content-Type: text/html; charset=UTF-8
+X-Pingback: https://trocradio.com/xmlrpc.php
+Link: <https://trocradio.com/wp-json/>; rel="https://api.w.org/"
+Link: <https://trocradio.com/wp-json/wp/v2/posts/12201>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://trocradio.com/?p=12201>; rel=shortlink
+Etag: "375414-1777440415;gz"
+X-Litespeed-Cache: miss
+Content-Encoding: gzip
+Vary: Accept-Encoding
+Date: Wed, 29 Apr 2026 05:26:55 GMT
+Server: LiteSpeed

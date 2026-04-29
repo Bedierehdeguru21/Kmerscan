@@ -1,0 +1,10 @@
+Content-Length: 167
+Server: CloudFront
+Date: Wed, 29 Apr 2026 05:03:36 GMT
+Content-Type: text/html
+Location: https://www.amazon.com/
+X-Cache: Redirect from cloudfront
+Via: 1.1 fd1b08501a460b28b85128c38403caa8.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: CPT51-P1
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: TdlOFkSXdew2SppF3La4IHw15k_7EwZS5HbyJzc-WkJ3utDnLbRayA==

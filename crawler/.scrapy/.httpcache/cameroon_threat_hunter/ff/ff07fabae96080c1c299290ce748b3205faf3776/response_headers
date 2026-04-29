@@ -1,0 +1,16 @@
+Server: nginx
+Date: Wed, 29 Apr 2026 05:16:57 GMT
+Content-Type: text/html; charset=utf-8
+X-Rid: 7372352687eb91a4f61d11a3d38ea672
+X-Frame-Options: deny
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Referrer-Policy: origin-when-cross-origin
+Content-Security-Policy-Report-Only: script-src 'self' https://assets.tumblr.com https://sb.scorecardresearch.com/beacon.js https://ssl.google-analytics.com/ga.js https://www.google-analytics.com/analytics.js https://fc.yahoo.com/sdarla/php/client.php https://s.yimg.com/rq/darla/ https://www.googletagservices.com/tag/js/gpt.js https://securepubads.g.doubleclick.net/gpt/ https://securepubads.g.doubleclick.net/gampad/ads https://pagead2.googlesyndication.com/pagead/osd.js https://www.google.com/recaptcha/api.js https://*.gemini.yahoo.com https://s.yimg.com/av/gemini/ga/gemini-iframe.js https://s.yimg.com/av/curveball/ 'unsafe-eval' 'nonce-BbG9zYCtpduABNpc2isjzdmN04'; object-src 'none'; worker-src blob:; base-uri 'self';
+Location: /widgets/share/tool?shareSource=legacy&canonicalUrl=&url=https%3A%2F%2Ftrocradio.com%2Fpodcast%2Flavenue-des-idees%2F&posttype=link&title=L%E2%80%99Avenue+des+id%C3%A9es&caption=&content=https%3A%2F%2Ftrocradio.com%2Fpodcast%2Flavenue-des-idees%2F
+X-Ua-Compatible: IE=Edge,chrome=1
+Alt-Svc: h3=":443"; ma=86400
+X-Nc: BYPASS jnb 1
+Server-Timing: a8c-cdn, dc;desc=jnb, cache;desc=BYPASS;dur=269.0
+Strict-Transport-Security: max-age=31536000; preload
+X-Tumblr-Country: CM

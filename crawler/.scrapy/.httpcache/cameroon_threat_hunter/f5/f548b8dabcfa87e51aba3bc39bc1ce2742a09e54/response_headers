@@ -1,0 +1,16 @@
+Server: nginx
+Date: Wed, 29 Apr 2026 05:18:26 GMT
+Content-Type: text/html; charset=utf-8
+X-Rid: af185ace667f4029a22138586de57b65
+X-Frame-Options: deny
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Referrer-Policy: origin-when-cross-origin
+Content-Security-Policy-Report-Only: script-src 'self' https://assets.tumblr.com https://sb.scorecardresearch.com/beacon.js https://ssl.google-analytics.com/ga.js https://www.google-analytics.com/analytics.js https://fc.yahoo.com/sdarla/php/client.php https://s.yimg.com/rq/darla/ https://www.googletagservices.com/tag/js/gpt.js https://securepubads.g.doubleclick.net/gpt/ https://securepubads.g.doubleclick.net/gampad/ads https://pagead2.googlesyndication.com/pagead/osd.js https://www.google.com/recaptcha/api.js https://*.gemini.yahoo.com https://s.yimg.com/av/gemini/ga/gemini-iframe.js https://s.yimg.com/av/curveball/ 'unsafe-eval' 'nonce-aI1tz1dfnuLa3vWbYzyAeWmzrJY'; object-src 'none'; worker-src blob:; base-uri 'self'; report-uri https://www.tumblr.com/svc/cspreports;
+Location: https://www.tumblr.com/widgets/share/tool/preview?shareSource=legacy&canonicalUrl=&url=https%3A%2F%2Ftrocradio.com%2Ffaible-connaissance-des-ressources-en-droits-humains-chez-les-nouveaux-arrivants-aux-t-n-o-une-etude-pousse-a-laction%2F&posttype=link&title=Faible+connaissance+des+ressources+en+droits+humains+chez+les+nouveaux+arrivants+aux+T.N.-O.+%3A+une+%C3%A9tude+pousse+%C3%A0+l%E2%80%99action&caption=&content=https%3A%2F%2Ftrocradio.com%2Ffaible-connaissance-des-ressources-en-droits-humains-chez-les-nouveaux-arrivants-aux-t-n-o-une-etude-pousse-a-laction%2F
+X-Ua-Compatible: IE=Edge,chrome=1
+Alt-Svc: h3=":443"; ma=86400
+X-Nc: BYPASS jnb 1
+Server-Timing: a8c-cdn, dc;desc=jnb, cache;desc=BYPASS;dur=269.0
+Strict-Transport-Security: max-age=31536000; preload
+X-Tumblr-Country: CM

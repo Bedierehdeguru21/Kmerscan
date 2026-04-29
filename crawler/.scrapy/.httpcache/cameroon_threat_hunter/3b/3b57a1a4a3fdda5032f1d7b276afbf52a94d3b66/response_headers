@@ -1,0 +1,16 @@
+Content-Length: 359
+Accept-Ranges: bytes
+Content-Encoding: gzip
+Cross-Origin-Opener-Policy-Report-Only: same-origin; report-to="youtube"
+Report-To: {"group":"youtube","max_age":2592000,"endpoints":[{"url":"https://csp.withgoogle.com/csp/report-to/youtube"}]}
+X-Content-Type-Options: nosniff
+Server: sffe
+X-Xss-Protection: 0
+Date: Wed, 29 Apr 2026 05:39:56 GMT
+Expires: Wed, 29 Apr 2026 05:39:56 GMT
+Cache-Control: public, max-age=0
+Last-Modified: Fri, 06 Jun 2025 21:08:00 GMT
+Content-Type: text/plain
+Vary: Accept-Encoding
+Age: 0
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000

@@ -1,0 +1,17 @@
+Date: Wed, 29 Apr 2026 05:39:53 GMT
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Location: https://237actu.com
+Cache-Control: no-cache, private
+Set-Cookie: XSRF-TOKEN=eyJpdiI6ImdIa2x5d3pXcWhRMm53N0N5Tk03Znc9PSIsInZhbHVlIjoianhUZktGZFd6QmVCK3FYRlRPZVdtY0M5MEVCckJNMkswWmxReFduTTd3RWdaRXZjdzVUZmM4NGVDcHpjejlvTk9HNVpJQng1bUZlL0Y2RTVlRldFdjdxSDRhMUc4Zk9NQ3hyYndNa2J4Q0FUekdPMUtBeFZQZXArYUw3WXlBV0oiLCJtYWMiOiI4NGNiMDc3NDRiMjI1YmExNTcxZDEyZWRlZjhmNTU1MjE1ZjVhYjNlNDA1MTdiZTg1ZDc0NGY4OTA1ODI4NzkyIiwidGFnIjoiIn0%3D; expires=Sat, 02 May 2026 05:39:53 GMT; Max-Age=259200; path=/; secure; samesite=lax
+Set-Cookie: repotz_app_session=eyJpdiI6ImVlbCtGais1eWFJMTQxWjFRL0Y4YUE9PSIsInZhbHVlIjoiVHk5VVpuRkhXM3ZBZWtiWHNzSmxoLy8zK1crQVI5M3A2cmJGSE9uTVByVTBIMlJ2Mm1vdllzN1NkOVgwaGViQkR5TjREeHkyVGg2RndWV25WZHYvQ3dyS1hyMHU2QWhUTVVORThLTnU5UUFrbTNSeERVcHFWTUR6VkpVREliTnQiLCJtYWMiOiJkYWUwZWZlZjZhMDUwNDFmMzY3N2ZjNTc1OGM1MmZjMDYwNzJmMTlhNTBhMDc5NmJkZjEyZTIyZWFlYTE3OTkxIiwidGFnIjoiIn0%3D; expires=Sat, 02 May 2026 05:39:53 GMT; Max-Age=259200; path=/; secure; httponly; samesite=lax
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Cf-Cache-Status: DYNAMIC
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=237,cfOrigin;dur=300
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ud8xvKrdeFbsiI3e9k3ATDrNxEnSvqfXT9hj73tLwunm8Jhn9x1m3I3PIVRLKybSY3pCX3QuXVNhl4bWejUXMWMSteeQOCniRM1UoV6RdGyEgZB7Pu7eQWt5kM3J"}]}
+Cf-Ray: 9f3bf7ff1f51392a-LOS
+Alt-Svc: h3=":443"; ma=86400
